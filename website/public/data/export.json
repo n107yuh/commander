@@ -373,6 +373,13 @@
       "wins" : 0
     },
     {
+      "losses" : 1,
+      "name" : "Fynn, the Fangbearer",
+      "totalGames" : 1,
+      "winRate" : 0,
+      "wins" : 0
+    },
+    {
       "colorIdentity" : [
         "R",
         "W"
@@ -669,9 +676,9 @@
       ],
       "losses" : 1,
       "name" : "Katara, the Fearless",
-      "totalGames" : 4,
-      "winRate" : 0.75,
-      "wins" : 3
+      "totalGames" : 5,
+      "winRate" : 0.8,
+      "wins" : 4
     },
     {
       "colorIdentity" : [
@@ -1037,10 +1044,10 @@
       "imageURLs" : [
         "https:\/\/cards.scryfall.io\/normal\/front\/5\/4\/54819d7a-eec6-49e6-a0bb-d9d07d42b4a6.jpg?1783908910"
       ],
-      "losses" : 0,
+      "losses" : 1,
       "name" : "Ovika, Enigma Goliath",
-      "totalGames" : 1,
-      "winRate" : 1,
+      "totalGames" : 2,
+      "winRate" : 0.5,
       "wins" : 1
     },
     {
@@ -1686,8 +1693,88 @@
       "wins" : 1
     }
   ],
-  "exportedAt" : "2026-11-25T03:15:50Z",
+  "exportedAt" : "2026-12-02T02:53:38Z",
   "games" : [
+    {
+      "date" : "2026-12-02T01:56:20Z",
+      "durationSeconds" : 3391.699324965477,
+      "isInPerson" : false,
+      "notes" : "Pertman rolled a nat 1",
+      "participants" : [
+        {
+          "commanderName" : "Katara, the Fearless",
+          "didWin" : true,
+          "openingHandSize" : 7,
+          "placement" : 0,
+          "playerName" : "Pertman",
+          "resolvedColorIdentity" : [
+            "W",
+            "U",
+            "G"
+          ],
+          "triggeredAchievements" : [
+            {
+              "description" : "Consecutive wins since your last loss.",
+              "id" : "winstreak",
+              "title" : "Win Streak"
+            },
+            {
+              "description" : "Roll a natural 1 at the start of the game and still win.",
+              "id" : "nat1-win",
+              "title" : "Cursed But Clutch"
+            },
+            {
+              "description" : "Win a game after going last.",
+              "id" : "comefrombehind",
+              "title" : "Come From Behind"
+            },
+            {
+              "description" : "Win a remote game.",
+              "id" : "digitalchampion",
+              "title" : "Digital Champion"
+            }
+          ],
+          "turnOrder" : 2,
+          "turnsPlayed" : 9
+        },
+        {
+          "commanderName" : "Fynn, the Fangbearer",
+          "didWin" : false,
+          "openingHandSize" : 7,
+          "placement" : 1,
+          "playerName" : "Noah",
+          "triggeredAchievements" : [
+            {
+              "description" : "Consecutive losses since your last win.",
+              "id" : "lossstreak",
+              "title" : "Loss Streak"
+            }
+          ],
+          "turnOrder" : 1,
+          "turnsPlayed" : 9
+        },
+        {
+          "commanderName" : "Ovika, Enigma Goliath",
+          "didWin" : false,
+          "openingHandSize" : 7,
+          "placement" : 2,
+          "playerName" : "Jake",
+          "resolvedColorIdentity" : [
+            "U",
+            "R"
+          ],
+          "triggeredAchievements" : [
+            {
+              "description" : "Go first but finish last.",
+              "id" : "botchedit",
+              "title" : "Botched It"
+            }
+          ],
+          "turnOrder" : 0,
+          "turnsPlayed" : 8
+        }
+      ]
+    },
     {
       "date" : "2026-11-24T04:23:00Z",
       "durationSeconds" : 5820,
@@ -10415,10 +10502,10 @@
           "title" : "Taste the Rainbow"
         }
       ],
-      "losses" : 51,
+      "losses" : 52,
       "name" : "Jake",
-      "totalGames" : 67,
-      "winRate" : 0.23880597014925373,
+      "totalGames" : 68,
+      "winRate" : 0.23529411764705882,
       "wins" : 16
     },
     {
@@ -10701,14 +10788,14 @@
           "title" : "50 Losses"
         },
         {
-          "description" : "Consecutive wins since your last loss.",
-          "id" : "winstreak",
-          "title" : "Win Streak"
-        },
-        {
           "description" : "Your longest winning streak ever.",
           "id" : "bestwinstreak",
           "title" : "Best Win Streak"
+        },
+        {
+          "description" : "Consecutive losses since your last win.",
+          "id" : "lossstreak",
+          "title" : "Loss Streak"
         },
         {
           "description" : "Your longest losing streak ever.",
@@ -10871,10 +10958,10 @@
           "title" : "Rat Bait"
         }
       ],
-      "losses" : 61,
+      "losses" : 62,
       "name" : "Noah",
-      "totalGames" : 83,
-      "winRate" : 0.26506024096385544,
+      "totalGames" : 84,
+      "winRate" : 0.2619047619047619,
       "wins" : 22
     },
     {
@@ -10890,14 +10977,14 @@
           "title" : "25 Losses"
         },
         {
+          "description" : "Consecutive wins since your last loss.",
+          "id" : "winstreak",
+          "title" : "Win Streak"
+        },
+        {
           "description" : "Your longest winning streak ever.",
           "id" : "bestwinstreak",
           "title" : "Best Win Streak"
-        },
-        {
-          "description" : "Consecutive losses since your last win.",
-          "id" : "lossstreak",
-          "title" : "Loss Streak"
         },
         {
           "description" : "Your longest losing streak ever.",
@@ -10985,6 +11072,11 @@
           "title" : "Critical Success"
         },
         {
+          "description" : "Roll a natural 1 at the start of the game and still win.",
+          "id" : "nat1-win",
+          "title" : "Cursed But Clutch"
+        },
+        {
           "description" : "Play Sol Ring on turn 1 and win the game.",
           "id" : "solring1-win",
           "title" : "Sol Ring, GG"
@@ -11042,9 +11134,9 @@
       ],
       "losses" : 42,
       "name" : "Pertman",
-      "totalGames" : 79,
-      "winRate" : 0.46835443037974683,
-      "wins" : 37
+      "totalGames" : 80,
+      "winRate" : 0.475,
+      "wins" : 38
     }
   ]
 }

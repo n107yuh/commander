@@ -373,6 +373,12 @@
       "wins" : 0
     },
     {
+      "colorIdentity" : [
+        "G"
+      ],
+      "imageURLs" : [
+        "https:\/\/cards.scryfall.io\/normal\/front\/6\/9\/699efb9e-2649-432b-8b2d-10775114c314.jpg?1783908919"
+      ],
       "losses" : 1,
       "name" : "Fynn, the Fangbearer",
       "totalGames" : 1,
@@ -661,9 +667,9 @@
       ],
       "losses" : 0,
       "name" : "Karlov of the Ghost Council",
-      "totalGames" : 3,
+      "totalGames" : 4,
       "winRate" : 1,
-      "wins" : 3
+      "wins" : 4
     },
     {
       "colorIdentity" : [
@@ -990,10 +996,10 @@
         "https:\/\/cards.scryfall.io\/normal\/front\/d\/5\/d5c53af9-7150-4e78-8771-2de7980aa307.jpg?1782684891",
         "https:\/\/cards.scryfall.io\/normal\/back\/d\/5\/d5c53af9-7150-4e78-8771-2de7980aa307.jpg?1782684891"
       ],
-      "losses" : 3,
+      "losses" : 4,
       "name" : "Norman Osborn \/\/ Green Goblin",
-      "totalGames" : 5,
-      "winRate" : 0.4,
+      "totalGames" : 6,
+      "winRate" : 0.3333333333333333,
       "wins" : 2
     },
     {
@@ -1142,10 +1148,10 @@
       "imageURLs" : [
         "https:\/\/cards.scryfall.io\/normal\/front\/0\/1\/011374c3-f69d-4573-8c32-5bd0fe083d6a.jpg?1752947475"
       ],
-      "losses" : 0,
+      "losses" : 1,
       "name" : "Ragost, Deft Gastronaut",
-      "totalGames" : 1,
-      "winRate" : 1,
+      "totalGames" : 2,
+      "winRate" : 0.5,
       "wins" : 1
     },
     {
@@ -1338,9 +1344,9 @@
       "imageURLs" : [
         "https:\/\/cards.scryfall.io\/normal\/front\/5\/5\/55c9e915-9cee-45c3-96aa-9dfd5a600d0a.jpg?1783913387"
       ],
-      "losses" : 2,
+      "losses" : 3,
       "name" : "The Celestial Toymaker",
-      "totalGames" : 2,
+      "totalGames" : 3,
       "winRate" : 0,
       "wins" : 0
     },
@@ -1693,8 +1699,133 @@
       "wins" : 1
     }
   ],
-  "exportedAt" : "2026-12-02T02:53:38Z",
+  "exportedAt" : "2026-12-02T04:37:40Z",
   "games" : [
+    {
+      "date" : "2026-12-02T03:03:22Z",
+      "durationSeconds" : 5220,
+      "isInPerson" : false,
+      "notes" : "Noah accidentally exited out and we lost the notable moments, so this was done from memory. Justin rolled a nat 20. Jake killed Justin with commander damage. Jake killed Pertman with commander damage. Jake killed Noah with commander damage. Pertman choked on his own spit. Pertman set up to have an amazing turn but then forgot that his frog had died years ago, he had to do a cheeky mana rewind, and then the turn still fizzled because his Laser came in tapped.",
+      "participants" : [
+        {
+          "commanderName" : "Karlov of the Ghost Council",
+          "didWin" : true,
+          "openingHandSize" : 7,
+          "placement" : 0,
+          "playerName" : "Jake",
+          "resolvedColorIdentity" : [
+            "W",
+            "B"
+          ],
+          "triggeredAchievements" : [
+            {
+              "description" : "Consecutive wins since your last loss.",
+              "id" : "winstreak",
+              "title" : "Win Streak"
+            },
+            {
+              "description" : "Win a game after going last.",
+              "id" : "comefrombehind",
+              "title" : "Come From Behind"
+            },
+            {
+              "description" : "Win a remote game.",
+              "id" : "digitalchampion",
+              "title" : "Digital Champion"
+            },
+            {
+              "description" : "Eliminate another player with 21+ commander damage.",
+              "id" : "commanderdamagekill",
+              "title" : "Commander Damage!"
+            }
+          ],
+          "turnOrder" : 3,
+          "turnsPlayed" : 12
+        },
+        {
+          "commanderName" : "Ragost, Deft Gastronaut",
+          "didWin" : false,
+          "openingHandSize" : 6,
+          "placement" : 1,
+          "playerName" : "Noah",
+          "resolvedColorIdentity" : [
+            "W",
+            "R"
+          ],
+          "triggeredAchievements" : [
+            {
+              "description" : "Get eliminated by 21+ commander damage.",
+              "id" : "commanderdamagedeath",
+              "title" : "Life Totals Don't Matter"
+            }
+          ],
+          "turnOrder" : 1,
+          "turnsPlayed" : 12
+        },
+        {
+          "commanderName" : "Norman Osborn \/\/ Green Goblin",
+          "didWin" : false,
+          "openingHandSize" : 7,
+          "placement" : 2,
+          "playerName" : "Pertman",
+          "resolvedColorIdentity" : [
+            "U",
+            "B",
+            "R"
+          ],
+          "triggeredAchievements" : [
+            {
+              "description" : "Consecutive losses since your last win.",
+              "id" : "lossstreak",
+              "title" : "Loss Streak"
+            },
+            {
+              "description" : "Get eliminated by 21+ commander damage.",
+              "id" : "commanderdamagedeath",
+              "title" : "Life Totals Don't Matter"
+            }
+          ],
+          "turnOrder" : 2,
+          "turnsPlayed" : 7
+        },
+        {
+          "commanderName" : "The Celestial Toymaker",
+          "didWin" : false,
+          "openingHandSize" : 7,
+          "placement" : 3,
+          "playerName" : "Justin",
+          "resolvedColorIdentity" : [
+            "W",
+            "U",
+            "B"
+          ],
+          "triggeredAchievements" : [
+            {
+              "description" : "Consecutive losses since your last win.",
+              "id" : "lossstreak",
+              "title" : "Loss Streak"
+            },
+            {
+              "description" : "Get eliminated by 21+ commander damage.",
+              "id" : "commanderdamagedeath",
+              "title" : "Life Totals Don't Matter"
+            },
+            {
+              "description" : "Go first but finish last.",
+              "id" : "botchedit",
+              "title" : "Botched It"
+            },
+            {
+              "description" : "Roll a natural 20 at the start of the game and still lose.",
+              "id" : "nat20-loss",
+              "title" : "Rolled Well, Played Poorly"
+            }
+          ],
+          "turnOrder" : 0,
+          "turnsPlayed" : 5
+        }
+      ]
+    },
     {
       "date" : "2026-12-02T01:56:20Z",
       "durationSeconds" : 3391.699324965477,
@@ -1743,6 +1874,9 @@
           "openingHandSize" : 7,
           "placement" : 1,
           "playerName" : "Noah",
+          "resolvedColorIdentity" : [
+            "G"
+          ],
           "triggeredAchievements" : [
             {
               "description" : "Consecutive losses since your last win.",
@@ -10362,14 +10496,14 @@
           "title" : "50 Losses"
         },
         {
+          "description" : "Consecutive wins since your last loss.",
+          "id" : "winstreak",
+          "title" : "Win Streak"
+        },
+        {
           "description" : "Your longest winning streak ever.",
           "id" : "bestwinstreak",
           "title" : "Best Win Streak"
-        },
-        {
-          "description" : "Consecutive losses since your last win.",
-          "id" : "lossstreak",
-          "title" : "Loss Streak"
         },
         {
           "description" : "Your longest losing streak ever.",
@@ -10504,9 +10638,9 @@
       ],
       "losses" : 52,
       "name" : "Jake",
-      "totalGames" : 68,
-      "winRate" : 0.23529411764705882,
-      "wins" : 16
+      "totalGames" : 69,
+      "winRate" : 0.2463768115942029,
+      "wins" : 17
     },
     {
       "achievements" : [
@@ -10521,14 +10655,14 @@
           "title" : "25 Losses"
         },
         {
-          "description" : "Consecutive wins since your last loss.",
-          "id" : "winstreak",
-          "title" : "Win Streak"
-        },
-        {
           "description" : "Your longest winning streak ever.",
           "id" : "bestwinstreak",
           "title" : "Best Win Streak"
+        },
+        {
+          "description" : "Consecutive losses since your last win.",
+          "id" : "lossstreak",
+          "title" : "Loss Streak"
         },
         {
           "description" : "Your longest losing streak ever.",
@@ -10586,6 +10720,11 @@
           "title" : "Sol Ring Wasn't Enough"
         },
         {
+          "description" : "Get eliminated by 21+ commander damage.",
+          "id" : "commanderdamagedeath",
+          "title" : "Life Totals Don't Matter"
+        },
+        {
           "description" : "Win a game with only 1 life remaining.",
           "id" : "dickswidth",
           "title" : "A Dick's Width"
@@ -10631,10 +10770,10 @@
           "title" : "Rat King"
         }
       ],
-      "losses" : 45,
+      "losses" : 46,
       "name" : "Justin",
-      "totalGames" : 51,
-      "winRate" : 0.11764705882352941,
+      "totalGames" : 52,
+      "winRate" : 0.11538461538461539,
       "wins" : 6
     },
     {
@@ -10958,10 +11097,10 @@
           "title" : "Rat Bait"
         }
       ],
-      "losses" : 62,
+      "losses" : 63,
       "name" : "Noah",
-      "totalGames" : 84,
-      "winRate" : 0.2619047619047619,
+      "totalGames" : 85,
+      "winRate" : 0.25882352941176473,
       "wins" : 22
     },
     {
@@ -10977,14 +11116,14 @@
           "title" : "25 Losses"
         },
         {
-          "description" : "Consecutive wins since your last loss.",
-          "id" : "winstreak",
-          "title" : "Win Streak"
-        },
-        {
           "description" : "Your longest winning streak ever.",
           "id" : "bestwinstreak",
           "title" : "Best Win Streak"
+        },
+        {
+          "description" : "Consecutive losses since your last win.",
+          "id" : "lossstreak",
+          "title" : "Loss Streak"
         },
         {
           "description" : "Your longest losing streak ever.",
@@ -11132,10 +11271,10 @@
           "title" : "WAIT!"
         }
       ],
-      "losses" : 42,
+      "losses" : 43,
       "name" : "Pertman",
-      "totalGames" : 80,
-      "winRate" : 0.475,
+      "totalGames" : 81,
+      "winRate" : 0.4691358024691358,
       "wins" : 38
     }
   ]

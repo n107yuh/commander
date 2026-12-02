@@ -1699,7 +1699,7 @@
       "wins" : 1
     }
   ],
-  "exportedAt" : "2026-12-02T04:37:40Z",
+  "exportedAt" : "2026-12-02T04:58:30Z",
   "games" : [
     {
       "date" : "2026-12-02T03:03:22Z",
@@ -1737,6 +1737,16 @@
               "description" : "Eliminate another player with 21+ commander damage.",
               "id" : "commanderdamagekill",
               "title" : "Commander Damage!"
+            },
+            {
+              "description" : "Win a game by defeating every other player yourself.",
+              "id" : "totalannihilation",
+              "title" : "Total Annihilation"
+            },
+            {
+              "description" : "Win a game by defeating every other player with commander damage.",
+              "id" : "commanderinchief",
+              "title" : "Commander in Chief"
             }
           ],
           "turnOrder" : 3,
@@ -2108,6 +2118,11 @@
               "description" : "Consecutive wins since your last loss.",
               "id" : "winstreak",
               "title" : "Win Streak"
+            },
+            {
+              "description" : "Win a game without taking any damage.",
+              "id" : "flawlessvictory",
+              "title" : "Flawless Victory"
             },
             {
               "description" : "Win a remote game.",
@@ -6622,6 +6637,16 @@
               "title" : "Commander Damage!"
             },
             {
+              "description" : "Win a game by defeating every other player yourself.",
+              "id" : "totalannihilation",
+              "title" : "Total Annihilation"
+            },
+            {
+              "description" : "Win a game by defeating every other player with commander damage.",
+              "id" : "commanderinchief",
+              "title" : "Commander in Chief"
+            },
+            {
               "description" : "Win the pod's fastest game on record.",
               "id" : "quickwin",
               "title" : "Quickest Win"
@@ -7332,6 +7357,16 @@
             "R"
           ],
           "triggeredAchievements" : [
+            {
+              "description" : "Win a game by defeating every other player yourself.",
+              "id" : "totalannihilation",
+              "title" : "Total Annihilation"
+            },
+            {
+              "description" : "Win a game by defeating every other player with commander damage.",
+              "id" : "commanderinchief",
+              "title" : "Commander in Chief"
+            },
             {
               "description" : "Play 25 total games.",
               "id" : "games-25",
@@ -10616,6 +10651,21 @@
           "title" : "Library Card: Declined"
         },
         {
+          "description" : "Win a game without taking any damage.",
+          "id" : "flawlessvictory",
+          "title" : "Flawless Victory"
+        },
+        {
+          "description" : "Win a game by defeating every other player yourself.",
+          "id" : "totalannihilation",
+          "title" : "Total Annihilation"
+        },
+        {
+          "description" : "Win a game by defeating every other player with commander damage.",
+          "id" : "commanderinchief",
+          "title" : "Commander in Chief"
+        },
+        {
           "description" : "Play 50 total games.",
           "id" : "games-50",
           "title" : "50 Games"
@@ -11244,6 +11294,16 @@
           "description" : "Eliminate another player with 10 poison counters.",
           "id" : "poisonkill",
           "title" : "Assassino!"
+        },
+        {
+          "description" : "Win a game by defeating every other player yourself.",
+          "id" : "totalannihilation",
+          "title" : "Total Annihilation"
+        },
+        {
+          "description" : "Win a game by defeating every other player with commander damage.",
+          "id" : "commanderinchief",
+          "title" : "Commander in Chief"
         },
         {
           "description" : "Play 75 total games.",

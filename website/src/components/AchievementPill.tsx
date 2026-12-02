@@ -91,7 +91,7 @@ export function AchievementPill({ a, count }: { a: AchievementData; count?: numb
         ) : tintFor(a.id) ? (
           <TintedEmoji emoji={icon} tint={tintFor(a.id)!} size={14} />
         ) : (
-          <span><Glyph icon={icon} /></span>
+          <span><Glyph icon={icon} compact /></span>
         )}
         <span>{title}{count && count >= 2 ? ` ×${count}` : ''}</span>
       </span>

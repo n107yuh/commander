@@ -9,14 +9,16 @@
 //
 // At exactly 2dppx (100% zoom on a retina screen) glyphs are rasterized on whole device pixels
 // and the crown landed ~1px right of the swords, so it gets an extra left shift there only.
-export function Glyph({ icon }: { icon: string }) {
+// `compact` is for the small inline pills, where the crown sits a little lower (touching the swords)
+// than on the larger catalog badge.
+export function Glyph({ icon, compact = false }: { icon: string; compact?: boolean }) {
   const [base, overlay] = icon.split('+')
   if (!overlay) return <>{icon}</>
   return (
     <span className="relative top-[4px] inline-block">
       {base}
-      <span aria-hidden className="absolute bottom-full left-1/2 -ml-[0.2px] [@media(resolution:2dppx)]:-ml-[0.8px] mb-[0.07em] leading-none">
-        <span className="block -translate-x-1/2 origin-bottom scale-[0.32] text-[30px] leading-none">{overlay}</span>
+      <span aria-hidden className={`absolute bottom-full left-1/2 -ml-[0.2px] [@media(resolution:2dppx)]:-ml-[0.8px] ${compact ? 'mb-[-0.7px]' : 'mb-[0.07em]'} leading-none`}>
+        <span className="block -translate-x-1/2 origin-bottom scale-[0.32] text-[1.6667em] leading-none">{overlay}</span>
       </span>
     </span>
   )

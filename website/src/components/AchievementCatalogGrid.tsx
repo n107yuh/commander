@@ -8,6 +8,7 @@ import { TintedEmoji, tintFor } from './TintedEmoji'
 import { LOSS_TIER_EMOJI } from '@/lib/lossTiers'
 import { RollBadge, rollShapeFor } from './RollBadge'
 import { EmptyDeck, milledColorFor } from './EmptyDeck'
+import { Glyph } from './Glyph'
 
 function iconFor(id: string): string {
   if (id.startsWith('wins-')) return '🏆'
@@ -57,7 +58,7 @@ function badgeFor(a: CatalogAchievement) {
     // of already-dark segments (e.g. black) against the page background.
     return <ColorWheel segments={a.wheel.segments} completed={a.wheel.completed} size={18} />
   }
-  return <span className={`text-lg leading-none ${a.isEarned ? '' : 'opacity-25 grayscale'}`}>{iconFor(a.id)}</span>
+  return <span className={`text-lg leading-none ${a.isEarned ? '' : 'opacity-25 grayscale'}`}><Glyph icon={iconFor(a.id)} /></span>
 }
 
 export function AchievementCatalogGrid({ items }: { items: CatalogAchievement[] }) {

@@ -273,7 +273,11 @@ struct SettingsView: View {
                 }
 
                 // Contextual hint
-                if def.numberPlaceholderHint {
+                if let hint = def.customHint {
+                    Text(hint)
+                        .font(.caption2)
+                        .foregroundStyle(.tertiary)
+                } else if def.numberPlaceholderHint {
                     Text("{name} is substituted with the player's name; {X} matches a number in the notes.")
                         .font(.caption2)
                         .foregroundStyle(.tertiary)
@@ -307,6 +311,15 @@ struct SettingsView: View {
                 return Achievement(id: def.id, title: def.title, description: "", progress: "",
                                    display: .tintedNumber(69, Color(red: 0.40, green: 0.75, blue: 0.45)),
                                    tint: .clear, isEarned: true)
+            case "flawlessvictory":
+                return Achievement(id: def.id, title: def.title, description: "", progress: "",
+                                   display: .emoji("💎"), tint: def.tint, isEarned: true)
+            case "totalannihilation":
+                return Achievement(id: def.id, title: def.title, description: "", progress: "",
+                                   display: .emoji("💥"), tint: def.tint, isEarned: true)
+            case "commanderinchief":
+                return Achievement(id: def.id, title: def.title, description: "", progress: "",
+                                   display: .overlayIcon("burst.fill", "crown.fill"), tint: def.tint, isEarned: true)
             case "negativelife":
                 return Achievement(id: def.id, title: def.title, description: "", progress: "",
                                    display: .emoji("🧟"), tint: def.tint, isEarned: true)

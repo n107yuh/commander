@@ -367,6 +367,7 @@ function buildCatalog(games: GameData[], asc: Dated[], desc: Dated[], playerName
     ] : []),
     { id: 'dickswidth', title: "A Dick's Width", description: 'Win a game with only 1 life remaining.', prompt: 'Win a game with 1 life left.' },
     { id: 'infinitecombo', title: 'And In That Moment...', description: 'Pull off an infinite combo in a game.', prompt: 'Pull off an infinite combo.' },
+    { id: 'flawlessvictory', title: 'Flawless Victory', description: 'Win a game without taking any damage.', prompt: 'Win without taking damage.' },
     { id: 'negativelife', title: 'Dead Man Walking', description: 'Win a game with a negative life total.', prompt: 'Win a game at negative life.' },
     ...(showPlayerOnly ? [
       { id: '52pickup', title: 'Oops, Butterfingers', description: 'Drop your cards on the floor.', prompt: 'Drop your cards on the floor.' },
@@ -403,6 +404,8 @@ function buildCatalog(games: GameData[], asc: Dated[], desc: Dated[], playerName
     { id: 'poisonkill', title: 'Assassino!', description: 'Eliminate another player with 10 poison counters.', prompt: 'Kill someone with 10 poison counters.' },
     { id: 'poisondeath', title: 'Inconceivable!', description: 'Get eliminated by 10 poison counters.', prompt: 'Get eliminated by 10 poison counters.' },
     { id: 'loophole', title: 'Loophole', description: "Win a game via a card's alternate win condition.", prompt: 'Win via an alternate win condition.' },
+    { id: 'totalannihilation', title: 'Total Annihilation', description: 'Win a game by defeating every other player yourself.', prompt: 'Defeat every other player yourself.' },
+    { id: 'commanderinchief', title: 'Commander in Chief', description: 'Win a game by defeating every other player with commander damage.', prompt: 'Defeat every other player with commander damage.' },
   ]
   for (const m of winConditions) {
     const info = triggeredInfo(asc, m.id)
@@ -663,6 +666,7 @@ export const ACHIEVEMENT_REFERENCE: { id: string; title: string; description: st
   { id: 'wentlast', title: 'Doomed From The Start', description: 'Go last and finish last.', category: 'Game Moments' },
   { id: 'nice', title: 'Nice', description: 'Win a game with exactly 69 life remaining.', category: 'Game Moments' },
   { id: 'dickswidth', title: "A Dick's Width", description: 'Win a game with only 1 life remaining.', category: 'Game Moments' },
+  { id: 'flawlessvictory', title: 'Flawless Victory', description: 'Win a game without taking any damage.', category: 'Game Moments' },
   { id: 'infinitecombo', title: 'And In That Moment...', description: 'Pull off an infinite combo in a game.', category: 'Game Moments' },
   { id: 'negativelife', title: 'Dead Man Walking', description: 'Win a game with a negative life total.', category: 'Game Moments' },
   { id: 'planeswalkerult', title: 'Unlimited Power!', description: "Use a planeswalker's ultimate ability.", category: 'Game Moments' },
@@ -674,6 +678,8 @@ export const ACHIEVEMENT_REFERENCE: { id: string; title: string; description: st
   { id: 'poisonkill', title: 'Assassino!', description: 'Eliminate another player with 10 poison counters.', category: 'Win Conditions' },
   { id: 'poisondeath', title: 'Inconceivable!', description: 'Get eliminated by 10 poison counters.', category: 'Win Conditions' },
   { id: 'loophole', title: 'Loophole', description: "Win a game via a card's alternate win condition.", category: 'Win Conditions' },
+  { id: 'totalannihilation', title: 'Total Annihilation', description: 'Win a game by defeating every other player yourself.', category: 'Win Conditions' },
+  { id: 'commanderinchief', title: 'Commander in Chief', description: 'Win a game by defeating every other player with commander damage.', category: 'Win Conditions' },
   ...[25, 50, 75, 100].map(n => ({ id: `games-${n}`, title: `${n} Games`, description: `Play ${n} total games.`, category: 'Veteran' })),
   ...[100, 250, 500, 1000].map(n => ({ id: `turns-${n}`, title: `${n} Turns`, description: `Play ${n} total turns.`, category: 'Veteran' })),
   { id: 'connoisseur', title: 'Connoisseur', description: 'Play 5+ distinct commanders.', category: 'Commanders' },

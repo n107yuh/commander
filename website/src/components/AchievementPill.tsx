@@ -4,6 +4,7 @@ import { TintedEmoji, tintFor } from './TintedEmoji'
 import { LOSS_TIER_EMOJI } from '@/lib/lossTiers'
 import { RollBadge, rollShapeFor } from './RollBadge'
 import { EmptyDeck, milledColorFor } from './EmptyDeck'
+import { Glyph } from './Glyph'
 
 export const ICON: Record<string, string> = {
   'firstblood': '🩸',
@@ -57,6 +58,9 @@ export const ICON: Record<string, string> = {
   'dickswidth': '🍆',
   'negativelife': '🧟',
   'planeswalkerult': '⚡',
+  'flawlessvictory': '💎',
+  'totalannihilation': '💥',
+  'commanderinchief': '⚔️+👑',
   'poisonkill': '🩸',
   'poisondeath': '🍷',
   'loophole': '🔓',
@@ -87,7 +91,7 @@ export function AchievementPill({ a, count }: { a: AchievementData; count?: numb
         ) : tintFor(a.id) ? (
           <TintedEmoji emoji={icon} tint={tintFor(a.id)!} size={14} />
         ) : (
-          <span>{icon}</span>
+          <span><Glyph icon={icon} /></span>
         )}
         <span>{title}{count && count >= 2 ? ` ×${count}` : ''}</span>
       </span>

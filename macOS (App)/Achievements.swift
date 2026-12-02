@@ -701,6 +701,53 @@ func computeAchievementCatalog(
         isEarned: loopholeCount > 0
     ))
 
+    // Flawless Victory / Total Annihilation / Commander in Chief — countable, all won-game checks
+    // read from the notes (see wonWithoutTakingDamage / eliminatedEveryOpponent / commanderDamagedEveryOpponent).
+    let flawlessCount: Int = noteCount(in: participations) { p, notes in
+        p.didWin && wonWithoutTakingDamage(p, notes: notes)
+    }
+    result.append(Achievement(
+        id: "flawlessvictory",
+        title: "Flawless Victory",
+        description: "Win a game without taking any damage.",
+        progress: flawlessCount > 0
+            ? "Earned \(flawlessCount) time\(flawlessCount == 1 ? "" : "s")"
+            : "Win without taking damage.",
+        display: .emoji("💎"),
+        tint: Color(red: 0.35, green: 0.75, blue: 0.90),
+        isEarned: flawlessCount > 0
+    ))
+
+    let annihilationCount: Int = noteCount(in: participations) { p, notes in
+        p.didWin && eliminatedEveryOpponent(p, notes: notes)
+    }
+    result.append(Achievement(
+        id: "totalannihilation",
+        title: "Total Annihilation",
+        description: "Win a game by defeating every other player yourself.",
+        progress: annihilationCount > 0
+            ? "Earned \(annihilationCount) time\(annihilationCount == 1 ? "" : "s")"
+            : "Defeat every other player yourself.",
+        display: .emoji("💥"),
+        tint: Color(red: 0.85, green: 0.30, blue: 0.15),
+        isEarned: annihilationCount > 0
+    ))
+
+    let chiefCount: Int = noteCount(in: participations) { p, notes in
+        p.didWin && commanderDamagedEveryOpponent(p, notes: notes)
+    }
+    result.append(Achievement(
+        id: "commanderinchief",
+        title: "Commander in Chief",
+        description: "Win a game by defeating every other player with commander damage.",
+        progress: chiefCount > 0
+            ? "Earned \(chiefCount) time\(chiefCount == 1 ? "" : "s")"
+            : "Defeat every other player with commander damage.",
+        display: .overlayIcon("burst.fill", "crown.fill"),
+        tint: Color(red: 0.80, green: 0.55, blue: 0.10),
+        isEarned: chiefCount > 0
+    ))
+
     // Dead Man Walking — countable: won while at a negative life total ("{name} won with -3 life").
     let negativeLifeCount: Int = noteCount(in: participations) { p, notes in
         p.didWin && wonWithNegativeLife(p, notes: notes)
@@ -1206,7 +1253,8 @@ func computeEarnedAchievements(
                "firstblood", "comefrombehind", "botchedit", "wentlast", "pacifist", "flyonthewall", "infinitecombo", "52pickup", "hattrick", "nice",
                "nat20-win", "nat20-loss", "nat1-win", "nat1-loss", "solring1-win", "solring1-loss",
                "commanderdamagekill", "commanderdamagedeath", "dickswidth", "milledkill", "milleddeath",
-               "poisonkill", "poisondeath", "loophole", "negativelife", "planeswalkerult"] {
+               "poisonkill", "poisondeath", "loophole", "negativelife", "planeswalkerult",
+               "flawlessvictory", "totalannihilation", "commanderinchief"] {
         if let a = catalog.first(where: { $0.id == id && $0.isEarned }) { result.append(a) }
     }
 
@@ -1468,6 +1516,39 @@ func perGameTriggeredAchievements(for participation: GameParticipant) -> [Achiev
             progress: "Earned this game",
             display: .tintedNumber(1, Color(red: 0.85, green: 0.35, blue: 0.20)),
             tint: .clear, isEarned: true
+        ))
+    }
+
+    // Flawless Victory
+    if participation.didWin && wonWithoutTakingDamage(participation, notes: notes) {
+        result.append(Achievement(
+            id: "flawlessvictory", title: "Flawless Victory",
+            description: "Win a game without taking any damage.",
+            progress: "Earned this game",
+            display: .emoji("💎"),
+            tint: Color(red: 0.35, green: 0.75, blue: 0.90), isEarned: true
+        ))
+    }
+
+    // Total Annihilation (also earned by Commander in Chief below)
+    if participation.didWin && eliminatedEveryOpponent(participation, notes: notes) {
+        result.append(Achievement(
+            id: "totalannihilation", title: "Total Annihilation",
+            description: "Win a game by defeating every other player yourself.",
+            progress: "Earned this game",
+            display: .emoji("💥"),
+            tint: Color(red: 0.85, green: 0.30, blue: 0.15), isEarned: true
+        ))
+    }
+
+    // Commander in Chief
+    if participation.didWin && commanderDamagedEveryOpponent(participation, notes: notes) {
+        result.append(Achievement(
+            id: "commanderinchief", title: "Commander in Chief",
+            description: "Win a game by defeating every other player with commander damage.",
+            progress: "Earned this game",
+            display: .overlayIcon("burst.fill", "crown.fill"),
+            tint: Color(red: 0.80, green: 0.55, blue: 0.10), isEarned: true
         ))
     }
 
@@ -1922,6 +2003,48 @@ private func ratDamageInNotes(_ notes: String) -> Int {
         total += Int(notes[numRange]) ?? 0
     }
     return total
+}
+
+/// Lowercased names of every other player in this participant's game.
+private func opponentNames(of p: GameParticipant) -> [String] {
+    guard let game = p.game else { return [] }
+    return game.participants
+        .filter { $0 !== p }
+        .compactMap { $0.player?.name.lowercased() }
+        .filter { !$0.isEmpty }
+}
+
+/// Flawless Victory: the notes say this player took no damage (editable phrases).
+private func wonWithoutTakingDamage(_ p: GameParticipant, notes: String) -> Bool {
+    guard let pname = p.player?.name.lowercased(), !pname.isEmpty else { return false }
+    return AchievementTriggerSettings.shared.matches(notes: notes, id: "flawlessvictory", playerName: pname)
+}
+
+/// Commander in Chief: this player defeated every other player with commander damage — either a
+/// whole-game phrase ("{name} killed everyone with commander damage") or the Commander Damage Kill
+/// phrase ("{name} killed {victim} with commander damage") matching for EVERY opponent.
+private func commanderDamagedEveryOpponent(_ p: GameParticipant, notes: String) -> Bool {
+    guard let pname = p.player?.name.lowercased(), !pname.isEmpty else { return false }
+    let settings = AchievementTriggerSettings.shared
+    if settings.matchesWholeGamePhrase(notes: notes, id: "commanderinchief", playerName: pname) { return true }
+    let opponents = opponentNames(of: p)
+    guard !opponents.isEmpty else { return false }
+    return opponents.allSatisfy {
+        settings.matches(notes: notes, id: "commanderdamagekill", playerName: pname, victimName: $0)
+    }
+}
+
+/// Total Annihilation: this player defeated every other player themselves — a whole-game phrase
+/// ("{name} killed everyone"), the per-victim phrase ("{name} killed {victim}") matching for EVERY
+/// opponent, or a Commander in Chief (killing everyone with commander damage counts for both).
+private func eliminatedEveryOpponent(_ p: GameParticipant, notes: String) -> Bool {
+    guard let pname = p.player?.name.lowercased(), !pname.isEmpty else { return false }
+    let settings = AchievementTriggerSettings.shared
+    if settings.matchesWholeGamePhrase(notes: notes, id: "totalannihilation", playerName: pname) { return true }
+    if settings.matchesForEveryOpponent(notes: notes, id: "totalannihilation", playerName: pname, opponentNames: opponentNames(of: p)) {
+        return true
+    }
+    return commanderDamagedEveryOpponent(p, notes: notes)
 }
 
 /// Whether this participant's notes say they won at a negative life total, using the editable

@@ -164,6 +164,16 @@ final class Game {
         }
     }
 
+    /// Every participant using `commander` — more than one when two players pilot the same
+    /// commander in one game.
+    func participants(withCommander commander: MTGCommander) -> [GameParticipant] {
+        let id = commander.persistentModelID
+        return participants.filter { p in
+            p.commander?.persistentModelID == id ||
+            p.partnerCommander?.persistentModelID == id
+        }
+    }
+
     func participant(withCommander commander: MTGCommander) -> GameParticipant? {
         let id = commander.persistentModelID
         return participants.first { p in

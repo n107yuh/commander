@@ -1,4 +1,5 @@
 import { ACHIEVEMENT_REFERENCE } from '@/lib/achievements'
+import { Glyph } from '@/components/Glyph'
 import { ICON } from '@/components/AchievementPill'
 import { ChampionCrown, CHAMPION_VARIANT } from '@/components/ChampionCrown'
 import { TintedEmoji, tintFor } from '@/components/TintedEmoji'
@@ -65,7 +66,7 @@ export default function AchievementsPage() {
                   ) : tintFor(a.id) ? (
                     <TintedEmoji emoji={iconFor(a.id)} tint={tintFor(a.id)!} size={18} />
                   ) : (
-                    <span className="text-lg leading-none">{iconFor(a.id)}</span>
+                    <span className="text-lg leading-none"><Glyph icon={iconFor(a.id)} /></span>
                   )}
                 </span>
                 <div className="min-w-0">

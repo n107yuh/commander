@@ -28,6 +28,8 @@ final class AchievementTriggerSettings {
         let victimPlaceholderHint: Bool
         /// When true: show a hint that {X} matches a number in the notes (see `numbers(...)`).
         var numberPlaceholderHint: Bool = false
+        /// Overrides the generic placeholder hint when a trigger has special matching rules.
+        var customHint: String? = nil
         let defaultConfig: TriggerConfig
     }
 
@@ -283,6 +285,47 @@ final class AchievementTriggerSettings {
                 matchAll: false
             )
         ),
+        TriggerDef(
+            id: "flawlessvictory",
+            title: "Flawless Victory",
+            icon: "diamond.fill",
+            tint: Color(red: 0.35, green: 0.75, blue: 0.90),
+            requiresPlayerName: false,
+            namePlaceholderHint: true,
+            victimPlaceholderHint: false,
+            defaultConfig: TriggerConfig(
+                phrases: ["{name} took no damage", "{name} won without taking damage"],
+                matchAll: false
+            )
+        ),
+        TriggerDef(
+            id: "totalannihilation",
+            title: "Total Annihilation",
+            icon: "burst.fill",
+            tint: Color(red: 0.85, green: 0.30, blue: 0.15),
+            requiresPlayerName: false,
+            namePlaceholderHint: true,
+            victimPlaceholderHint: true,
+            customHint: "Phrases without {victim} describe the whole game. A phrase with {victim} counts only when it matches for every other player in the game — e.g. \"{name} killed {victim}\" noted once per opponent.",
+            defaultConfig: TriggerConfig(
+                phrases: ["{name} eliminated every player", "{name} killed everyone", "{name} killed {victim}"],
+                matchAll: false
+            )
+        ),
+        TriggerDef(
+            id: "commanderinchief",
+            title: "Commander in Chief",
+            icon: "burst.fill",
+            tint: Color(red: 0.80, green: 0.55, blue: 0.10),
+            requiresPlayerName: false,
+            namePlaceholderHint: true,
+            victimPlaceholderHint: false,
+            customHint: "Also earned automatically when your Commander Damage Kill phrase matches for every other player in the game. Earning this counts toward Total Annihilation too.",
+            defaultConfig: TriggerConfig(
+                phrases: ["{name} killed everyone with commander damage"],
+                matchAll: false
+            )
+        ),
     ]
 
     private var configs: [String: TriggerConfig] = [:]
@@ -333,6 +376,38 @@ final class AchievementTriggerSettings {
         return cfg.matchAll
             ? substituted.allSatisfy { lower.contains($0) }
             : substituted.contains { lower.contains($0) }
+    }
+
+    /// Whether the notes contain one of this achievement's whole-game phrases — those with no
+    /// `{victim}` (e.g. "{name} killed everyone"). Phrases that name a victim are ignored here;
+    /// see `matchesForEveryOpponent`.
+    func matchesWholeGamePhrase(notes: String, id: String, playerName: String) -> Bool {
+        let lower = notes.lowercased()
+        let lowerName = playerName.lowercased()
+        return config(for: id).phrases
+            .filter { !$0.contains("{victim}") }
+            .contains { lower.contains($0.replacingOccurrences(of: "{name}", with: lowerName).lowercased()) }
+    }
+
+    /// Whether, for EVERY listed opponent, at least one of this achievement's `{victim}` phrases
+    /// matches the notes (e.g. "noah killed justin" and "noah killed jake" for a 3-player game).
+    /// False when there are no opponents.
+    func matchesForEveryOpponent(notes: String, id: String, playerName: String, opponentNames: [String]) -> Bool {
+        guard !opponentNames.isEmpty else { return false }
+        let lower = notes.lowercased()
+        let lowerName = playerName.lowercased()
+        let victimPhrases = config(for: id).phrases.filter { $0.contains("{victim}") }
+        guard !victimPhrases.isEmpty else { return false }
+        return opponentNames.allSatisfy { opponent in
+            let lowerOpponent = opponent.lowercased()
+            return victimPhrases.contains { phrase in
+                lower.contains(
+                    phrase.replacingOccurrences(of: "{name}", with: lowerName)
+                        .replacingOccurrences(of: "{victim}", with: lowerOpponent)
+                        .lowercased()
+                )
+            }
+        }
     }
 
     /// Every number captured by this achievement's `{X}` phrases (e.g. "{name} won with {X} life"

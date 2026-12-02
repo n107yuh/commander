@@ -415,22 +415,26 @@ extension MTGCommander {
             guard !otherOnMySeat else { continue }
             guard game.containsCommander(other) else { continue }
 
+            // Two players can pilot the same commander in one game, so consider every pilot of `other`.
+            let theirParts = game.participants(withCommander: other)
+
             if myPart.didWin {
                 rec.myWins += 1
-            } else if let otherPart = game.participant(withCommander: other), otherPart.didWin {
+            } else if theirParts.contains(where: { $0.didWin }) {
                 rec.theirWins += 1
             } else {
                 rec.otherWins += 1
             }
 
-            let theirPart = game.participant(withCommander: other)
             if myPart.turnOrder >= 0 { myTurns.append(myPart.turnOrder) }
-            if let tp = theirPart, tp.turnOrder >= 0 { theirTurns.append(tp.turnOrder) }
-            if let tp = theirPart, myPart.turnOrder >= 0, tp.turnOrder >= 0 {
-                if myPart.turnOrder < tp.turnOrder {
-                    turn.iWentBefore += 1
-                } else if tp.turnOrder < myPart.turnOrder {
-                    turn.theyWentBefore += 1
+            for tp in theirParts {
+                if tp.turnOrder >= 0 { theirTurns.append(tp.turnOrder) }
+                if myPart.turnOrder >= 0, tp.turnOrder >= 0 {
+                    if myPart.turnOrder < tp.turnOrder {
+                        turn.iWentBefore += 1
+                    } else if tp.turnOrder < myPart.turnOrder {
+                        turn.theyWentBefore += 1
+                    }
                 }
             }
         }

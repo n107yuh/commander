@@ -7,7 +7,7 @@ export function Glyph({ icon }: { icon: string }) {
   return (
     <span className="relative inline-block">
       {base}
-      <span className="absolute left-1/2 -translate-x-1/2 -top-[0.55em] text-[0.6em] leading-none">{overlay}</span>
+      <span className="absolute left-1/2 -translate-x-1/2 -top-[1em] text-[0.6em] leading-none">{overlay}</span>
     </span>
   )
 }

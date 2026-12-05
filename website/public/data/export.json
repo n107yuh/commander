@@ -201,10 +201,10 @@
       "imageURLs" : [
         "https:\/\/cards.scryfall.io\/normal\/front\/1\/5\/15ec5a20-4e8f-40b2-9abf-c0bf1cf816c3.jpg?1783942204"
       ],
-      "losses" : 7,
+      "losses" : 8,
       "name" : "Chromium",
-      "totalGames" : 10,
-      "winRate" : 0.3,
+      "totalGames" : 11,
+      "winRate" : 0.2727272727272727,
       "wins" : 3
     },
     {
@@ -248,6 +248,13 @@
       "totalGames" : 3,
       "winRate" : 0.6666666666666666,
       "wins" : 2
+    },
+    {
+      "losses" : 1,
+      "name" : "Dal R'El, Augment Orphan",
+      "totalGames" : 1,
+      "winRate" : 0,
+      "wins" : 0
     },
     {
       "colorIdentity" : [
@@ -1531,9 +1538,9 @@
       ],
       "losses" : 2,
       "name" : "Urza, Lord High Artificer",
-      "totalGames" : 2,
-      "winRate" : 0,
-      "wins" : 0
+      "totalGames" : 3,
+      "winRate" : 0.3333333333333333,
+      "wins" : 1
     },
     {
       "colorIdentity" : [
@@ -1699,8 +1706,68 @@
       "wins" : 1
     }
   ],
-  "exportedAt" : "2026-12-02T04:58:30Z",
+  "exportedAt" : "2026-12-05T04:25:37Z",
   "games" : [
+    {
+      "date" : "2026-12-05T03:51:06Z",
+      "durationSeconds" : 1969.2938870191574,
+      "isInPerson" : false,
+      "notes" : "Noah and Justin were both absolutely fucked by their draws and getting zero lands. Justin was killed and had zero cards on his board (after he had to wipe everything from his [[Lich’s Tomb]]).",
+      "participants" : [
+        {
+          "commanderName" : "Urza, Lord High Artificer",
+          "didWin" : true,
+          "openingHandSize" : 7,
+          "placement" : 0,
+          "playerName" : "Jake",
+          "resolvedColorIdentity" : [
+            "U"
+          ],
+          "triggeredAchievements" : [
+            {
+              "description" : "Win a remote game.",
+              "id" : "digitalchampion",
+              "title" : "Digital Champion"
+            }
+          ],
+          "turnOrder" : 1,
+          "turnsPlayed" : 9
+        },
+        {
+          "commanderName" : "Dal R'El, Augment Orphan",
+          "didWin" : false,
+          "openingHandSize" : 7,
+          "placement" : 1,
+          "playerName" : "Noah",
+          "triggeredAchievements" : [
+
+          ],
+          "turnOrder" : 2,
+          "turnsPlayed" : 8
+        },
+        {
+          "commanderName" : "Chromium",
+          "didWin" : false,
+          "openingHandSize" : 7,
+          "placement" : 2,
+          "playerName" : "Justin",
+          "resolvedColorIdentity" : [
+            "W",
+            "U",
+            "B"
+          ],
+          "triggeredAchievements" : [
+            {
+              "description" : "Go first but finish last.",
+              "id" : "botchedit",
+              "title" : "Botched It"
+            }
+          ],
+          "turnOrder" : 0,
+          "turnsPlayed" : 8
+        }
+      ]
+    },
     {
       "date" : "2026-12-02T03:03:22Z",
       "durationSeconds" : 5220,
@@ -10688,9 +10755,9 @@
       ],
       "losses" : 52,
       "name" : "Jake",
-      "totalGames" : 69,
-      "winRate" : 0.2463768115942029,
-      "wins" : 17
+      "totalGames" : 70,
+      "winRate" : 0.2571428571428571,
+      "wins" : 18
     },
     {
       "achievements" : [
@@ -10820,10 +10887,10 @@
           "title" : "Rat King"
         }
       ],
-      "losses" : 46,
+      "losses" : 47,
       "name" : "Justin",
-      "totalGames" : 52,
-      "winRate" : 0.11538461538461539,
+      "totalGames" : 53,
+      "winRate" : 0.11320754716981132,
       "wins" : 6
     },
     {
@@ -11147,10 +11214,10 @@
           "title" : "Rat Bait"
         }
       ],
-      "losses" : 63,
+      "losses" : 64,
       "name" : "Noah",
-      "totalGames" : 85,
-      "winRate" : 0.25882352941176473,
+      "totalGames" : 86,
+      "winRate" : 0.2558139534883721,
       "wins" : 22
     },
     {

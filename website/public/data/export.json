@@ -201,10 +201,10 @@
       "imageURLs" : [
         "https:\/\/cards.scryfall.io\/normal\/front\/1\/5\/15ec5a20-4e8f-40b2-9abf-c0bf1cf816c3.jpg?1783942204"
       ],
-      "losses" : 8,
+      "losses" : 9,
       "name" : "Chromium",
-      "totalGames" : 11,
-      "winRate" : 0.2727272727272727,
+      "totalGames" : 12,
+      "winRate" : 0.25,
       "wins" : 3
     },
     {
@@ -250,9 +250,16 @@
       "wins" : 2
     },
     {
-      "losses" : 1,
+      "colorIdentity" : [
+        "G",
+        "R"
+      ],
+      "imageURLs" : [
+        "https:\/\/cards.scryfall.io\/normal\/front\/0\/d\/0da52d3a-dd83-4662-8e6d-3f4d4d389c3d.jpg?1792508298"
+      ],
+      "losses" : 2,
       "name" : "Dal R'El, Augment Orphan",
-      "totalGames" : 1,
+      "totalGames" : 2,
       "winRate" : 0,
       "wins" : 0
     },
@@ -1261,6 +1268,13 @@
       "wins" : 0
     },
     {
+      "losses" : 0,
+      "name" : "Sephiroth, Fabled SOLDIER \/\/ Sephiroth, One-Winged Angel",
+      "totalGames" : 1,
+      "winRate" : 1,
+      "wins" : 1
+    },
+    {
       "colorIdentity" : [
         "B"
       ],
@@ -1706,8 +1720,79 @@
       "wins" : 1
     }
   ],
-  "exportedAt" : "2026-12-05T04:25:37Z",
+  "exportedAt" : "2026-12-05T05:54:40Z",
   "games" : [
+    {
+      "date" : "2026-12-05T04:30:49Z",
+      "durationSeconds" : 4922.963582992554,
+      "isInPerson" : false,
+      "notes" : "Jake rolled a nat 20. Justin used [[Puca’s Mischief]] to steal Jake’s Sephiroth. Noah made so many [[Scute Swarm]]s but they were used against him by Jake twice. Once with [[Toxic Deluge]] to flip [[Sephirothm Fabled SOLDIER]] and the other with [[Massacre Wurm]]. Justin was brought down to -28 but had a [[Platinum Angel]]. Jake tried to end the game with a [[Meathook Massacre]] but Justin played [[Arcane Denial]]. Justin recommended watching Townsends on YouTube, specifically the Pemmican series. Jake was finally able to get rid of Justin’s [[Platinum Angel]] with [[Grave Pact]] and sacrificing his own creatures, but Justin played [[Stunning Reversal]] to save himself, but then Jake used his [[Phyrexian Altar]] to immediately sacrifice 2 more creatures.",
+      "participants" : [
+        {
+          "commanderName" : "Sephiroth, Fabled SOLDIER \/\/ Sephiroth, One-Winged Angel",
+          "didWin" : true,
+          "openingHandSize" : 7,
+          "placement" : 0,
+          "playerName" : "Jake",
+          "triggeredAchievements" : [
+            {
+              "description" : "Roll a natural 20 at the start of the game and win.",
+              "id" : "nat20-win",
+              "title" : "Critical Success"
+            },
+            {
+              "description" : "Win a game after going first.",
+              "id" : "firstblood",
+              "title" : "First Blood"
+            },
+            {
+              "description" : "Win a remote game.",
+              "id" : "digitalchampion",
+              "title" : "Digital Champion"
+            }
+          ],
+          "turnOrder" : 0,
+          "turnsPlayed" : 15
+        },
+        {
+          "commanderName" : "Chromium",
+          "didWin" : false,
+          "openingHandSize" : 7,
+          "placement" : 1,
+          "playerName" : "Justin",
+          "resolvedColorIdentity" : [
+            "W",
+            "U",
+            "B"
+          ],
+          "triggeredAchievements" : [
+
+          ],
+          "turnOrder" : 1,
+          "turnsPlayed" : 15
+        },
+        {
+          "commanderName" : "Dal R'El, Augment Orphan",
+          "didWin" : false,
+          "openingHandSize" : 7,
+          "placement" : 2,
+          "playerName" : "Noah",
+          "resolvedColorIdentity" : [
+            "R",
+            "G"
+          ],
+          "triggeredAchievements" : [
+            {
+              "description" : "Go last and finish last.",
+              "id" : "wentlast",
+              "title" : "Doomed From The Start"
+            }
+          ],
+          "turnOrder" : 2,
+          "turnsPlayed" : 6
+        }
+      ]
+    },
     {
       "date" : "2026-12-05T03:51:06Z",
       "durationSeconds" : 1969.2938870191574,
@@ -1739,6 +1824,10 @@
           "openingHandSize" : 7,
           "placement" : 1,
           "playerName" : "Noah",
+          "resolvedColorIdentity" : [
+            "R",
+            "G"
+          ],
           "triggeredAchievements" : [
 
           ],
@@ -10683,6 +10772,11 @@
           "title" : "Hat Trick"
         },
         {
+          "description" : "Roll a natural 20 at the start of the game and win.",
+          "id" : "nat20-win",
+          "title" : "Critical Success"
+        },
+        {
           "description" : "Roll a natural 20 at the start of the game and still lose.",
           "id" : "nat20-loss",
           "title" : "Rolled Well, Played Poorly"
@@ -10755,9 +10849,9 @@
       ],
       "losses" : 52,
       "name" : "Jake",
-      "totalGames" : 70,
-      "winRate" : 0.2571428571428571,
-      "wins" : 18
+      "totalGames" : 71,
+      "winRate" : 0.2676056338028169,
+      "wins" : 19
     },
     {
       "achievements" : [
@@ -10887,10 +10981,10 @@
           "title" : "Rat King"
         }
       ],
-      "losses" : 47,
+      "losses" : 48,
       "name" : "Justin",
-      "totalGames" : 53,
-      "winRate" : 0.11320754716981132,
+      "totalGames" : 54,
+      "winRate" : 0.1111111111111111,
       "wins" : 6
     },
     {
@@ -11214,10 +11308,10 @@
           "title" : "Rat Bait"
         }
       ],
-      "losses" : 64,
+      "losses" : 65,
       "name" : "Noah",
-      "totalGames" : 86,
-      "winRate" : 0.2558139534883721,
+      "totalGames" : 87,
+      "winRate" : 0.25287356321839083,
       "wins" : 22
     },
     {

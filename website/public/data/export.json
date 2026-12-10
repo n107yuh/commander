@@ -1727,7 +1727,7 @@
       "wins" : 1
     }
   ],
-  "exportedAt" : "2026-12-10T05:42:33Z",
+  "exportedAt" : "2026-12-10T05:45:10Z",
   "games" : [
     {
       "date" : "2026-12-10T04:30:55Z",
@@ -1753,6 +1753,11 @@
               "title" : "Win Streak"
             },
             {
+              "description" : "Win a 6-player \"Partners\" game.",
+              "id" : "partnersformat",
+              "title" : "Partners in Crime-mander"
+            },
+            {
               "description" : "Win a remote game.",
               "id" : "digitalchampion",
               "title" : "Digital Champion"
@@ -1775,6 +1780,11 @@
               "description" : "Consecutive wins since your last loss.",
               "id" : "winstreak",
               "title" : "Win Streak"
+            },
+            {
+              "description" : "Win a 6-player \"Partners\" game.",
+              "id" : "partnersformat",
+              "title" : "Partners in Crime-mander"
             },
             {
               "description" : "Win a game in the fewest turns on record.",
@@ -11037,6 +11047,11 @@
           "title" : "You Get A Stars"
         },
         {
+          "description" : "Win a 6-player \"Partners\" game.",
+          "id" : "partnersformat",
+          "title" : "Partners in Crime-mander"
+        },
+        {
           "description" : "Win a game after going first.",
           "id" : "firstblood",
           "title" : "First Blood"
@@ -11719,6 +11734,11 @@
           "description" : "Win a 5-player game.",
           "id" : "starformat",
           "title" : "You Get A Stars"
+        },
+        {
+          "description" : "Win a 6-player \"Partners\" game.",
+          "id" : "partnersformat",
+          "title" : "Partners in Crime-mander"
         },
         {
           "description" : "Win a game after going first.",

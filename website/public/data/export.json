@@ -1727,7 +1727,7 @@
       "wins" : 1
     }
   ],
-  "exportedAt" : "2026-12-10T05:45:10Z",
+  "exportedAt" : "2026-12-10T05:49:06Z",
   "games" : [
     {
       "date" : "2026-12-10T04:30:55Z",
@@ -1865,23 +1865,14 @@
           "didWin" : false,
           "openingHandSize" : 7,
           "placement" : 4,
-          "playerName" : "Josh",
+          "playerName" : "Margolis",
           "resolvedColorIdentity" : [
             "W",
             "U",
             "R"
           ],
           "triggeredAchievements" : [
-            {
-              "description" : "Consecutive losses since your last win.",
-              "id" : "lossstreak",
-              "title" : "Loss Streak"
-            },
-            {
-              "description" : "Your longest losing streak ever.",
-              "id" : "bestlossstreak",
-              "title" : "Worst Loss Streak"
-            }
+
           ],
           "turnOrder" : 2,
           "turnsPlayed" : 5
@@ -11176,25 +11167,6 @@
     {
       "achievements" : [
         {
-          "description" : "Consecutive losses since your last win.",
-          "id" : "lossstreak",
-          "title" : "Loss Streak"
-        },
-        {
-          "description" : "Your longest losing streak ever.",
-          "id" : "bestlossstreak",
-          "title" : "Worst Loss Streak"
-        }
-      ],
-      "losses" : 1,
-      "name" : "Josh",
-      "totalGames" : 1,
-      "winRate" : 0,
-      "wins" : 0
-    },
-    {
-      "achievements" : [
-        {
           "description" : "Win 5 games.",
           "id" : "wins-5",
           "title" : "5 Wins"
@@ -11389,10 +11361,10 @@
           "title" : "Connoisseur"
         }
       ],
-      "losses" : 17,
+      "losses" : 18,
       "name" : "Margolis",
-      "totalGames" : 21,
-      "winRate" : 0.19047619047619047,
+      "totalGames" : 22,
+      "winRate" : 0.18181818181818182,
       "wins" : 4
     },
     {

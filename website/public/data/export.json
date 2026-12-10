@@ -68,10 +68,10 @@
       "imageURLs" : [
         "https:\/\/cards.scryfall.io\/normal\/front\/5\/9\/5924c01f-2815-4e37-b700-3ba6cc81e0e4.jpg?1768940591"
       ],
-      "losses" : 2,
+      "losses" : 3,
       "name" : "Ashling, the Limitless",
-      "totalGames" : 3,
-      "winRate" : 0.3333333333333333,
+      "totalGames" : 4,
+      "winRate" : 0.25,
       "wins" : 1
     },
     {
@@ -166,10 +166,10 @@
       "imageURLs" : [
         "https:\/\/cards.scryfall.io\/normal\/front\/6\/1\/61a51b67-d941-4e07-9c12-ffe583cb65d4.jpg?1783903303"
       ],
-      "losses" : 7,
+      "losses" : 8,
       "name" : "Captain America, Team Leader",
-      "totalGames" : 8,
-      "winRate" : 0.125,
+      "totalGames" : 9,
+      "winRate" : 0.1111111111111111,
       "wins" : 1
     },
     {
@@ -589,9 +589,9 @@
       "imageURLs" : [
         "https:\/\/cards.scryfall.io\/normal\/front\/c\/1\/c1f5bcc4-3ec7-42ae-8e4b-80a9b9135ff0.jpg?1744152961"
       ],
-      "losses" : 4,
+      "losses" : 5,
       "name" : "Jasmine Boreal of the Seven",
-      "totalGames" : 4,
+      "totalGames" : 5,
       "winRate" : 0,
       "wins" : 0
     },
@@ -604,10 +604,10 @@
         "https:\/\/cards.scryfall.io\/normal\/front\/6\/1\/61237530-ad49-469c-a952-67c92315708e.jpg?1783902978",
         "https:\/\/cards.scryfall.io\/normal\/back\/6\/1\/61237530-ad49-469c-a952-67c92315708e.jpg?1783902978"
       ],
-      "losses" : 3,
+      "losses" : 4,
       "name" : "Jennifer Walters \/\/ The Sensational She-Hulk",
-      "totalGames" : 6,
-      "winRate" : 0.5,
+      "totalGames" : 7,
+      "winRate" : 0.42857142857142855,
       "wins" : 3
     },
     {
@@ -1093,9 +1093,9 @@
       ],
       "losses" : 1,
       "name" : "Phage the Untouchable",
-      "totalGames" : 1,
-      "winRate" : 0,
-      "wins" : 0
+      "totalGames" : 2,
+      "winRate" : 0.5,
+      "wins" : 1
     },
     {
       "colorIdentity" : [
@@ -1546,9 +1546,9 @@
       ],
       "losses" : 2,
       "name" : "Ureni of the Unwritten",
-      "totalGames" : 4,
-      "winRate" : 0.5,
-      "wins" : 2
+      "totalGames" : 5,
+      "winRate" : 0.6,
+      "wins" : 3
     },
     {
       "colorIdentity" : [
@@ -1727,8 +1727,176 @@
       "wins" : 1
     }
   ],
-  "exportedAt" : "2026-12-10T04:15:36Z",
+  "exportedAt" : "2026-12-10T05:42:33Z",
   "games" : [
+    {
+      "date" : "2026-12-10T04:30:55Z",
+      "durationSeconds" : 4215.190930008888,
+      "isInPerson" : false,
+      "notes" : "Noah and Jake both rolled for Josh and both rolled a 14. The format was Secret Partners but they weren’t secret. Teams were Noah + Josh, Max + Justin, and Jake + Pertman. Max played a turn 1 sol ring. Jake did not deal damage to anyone. Jake did not attack.",
+      "participants" : [
+        {
+          "commanderName" : "Ureni of the Unwritten",
+          "didWin" : true,
+          "openingHandSize" : 7,
+          "placement" : 0,
+          "playerName" : "Pertman",
+          "resolvedColorIdentity" : [
+            "U",
+            "R",
+            "G"
+          ],
+          "triggeredAchievements" : [
+            {
+              "description" : "Consecutive wins since your last loss.",
+              "id" : "winstreak",
+              "title" : "Win Streak"
+            },
+            {
+              "description" : "Win a remote game.",
+              "id" : "digitalchampion",
+              "title" : "Digital Champion"
+            }
+          ],
+          "turnOrder" : 4,
+          "turnsPlayed" : 6
+        },
+        {
+          "commanderName" : "Phage the Untouchable",
+          "didWin" : true,
+          "openingHandSize" : 7,
+          "placement" : 0,
+          "playerName" : "Jake",
+          "resolvedColorIdentity" : [
+            "B"
+          ],
+          "triggeredAchievements" : [
+            {
+              "description" : "Consecutive wins since your last loss.",
+              "id" : "winstreak",
+              "title" : "Win Streak"
+            },
+            {
+              "description" : "Win a game in the fewest turns on record.",
+              "id" : "blitzkrieg",
+              "title" : "Blitzkrieg"
+            },
+            {
+              "description" : "Win a game after going last.",
+              "id" : "comefrombehind",
+              "title" : "Come From Behind"
+            },
+            {
+              "description" : "Win a remote game.",
+              "id" : "digitalchampion",
+              "title" : "Digital Champion"
+            },
+            {
+              "description" : "Play an entire game without attacking another player.",
+              "id" : "pacifist",
+              "title" : "Pacifist"
+            },
+            {
+              "description" : "Play an entire game without dealing any damage.",
+              "id" : "flyonthewall",
+              "title" : "Fly On The Wall"
+            }
+          ],
+          "turnOrder" : 5,
+          "turnsPlayed" : 5
+        },
+        {
+          "commanderName" : "Jennifer Walters \/\/ The Sensational She-Hulk",
+          "didWin" : false,
+          "openingHandSize" : 7,
+          "placement" : 2,
+          "playerName" : "Max",
+          "resolvedColorIdentity" : [
+            "W",
+            "G"
+          ],
+          "triggeredAchievements" : [
+            {
+              "description" : "Consecutive losses since your last win.",
+              "id" : "lossstreak",
+              "title" : "Loss Streak"
+            },
+            {
+              "description" : "Max graces the table with their presence.",
+              "id" : "max-zeus",
+              "title" : "Look What the Zeus Dragged In"
+            }
+          ],
+          "turnOrder" : 0,
+          "turnsPlayed" : 6
+        },
+        {
+          "commanderName" : "Jasmine Boreal of the Seven",
+          "didWin" : false,
+          "openingHandSize" : 7,
+          "placement" : 2,
+          "playerName" : "Justin",
+          "resolvedColorIdentity" : [
+            "W",
+            "G"
+          ],
+          "triggeredAchievements" : [
+            {
+              "description" : "Lose 50 games.",
+              "id" : "losses-50",
+              "title" : "50 Losses"
+            }
+          ],
+          "turnOrder" : 3,
+          "turnsPlayed" : 6
+        },
+        {
+          "commanderName" : "Captain America, Team Leader",
+          "didWin" : false,
+          "openingHandSize" : 7,
+          "placement" : 4,
+          "playerName" : "Josh",
+          "resolvedColorIdentity" : [
+            "W",
+            "U",
+            "R"
+          ],
+          "triggeredAchievements" : [
+            {
+              "description" : "Consecutive losses since your last win.",
+              "id" : "lossstreak",
+              "title" : "Loss Streak"
+            },
+            {
+              "description" : "Your longest losing streak ever.",
+              "id" : "bestlossstreak",
+              "title" : "Worst Loss Streak"
+            }
+          ],
+          "turnOrder" : 2,
+          "turnsPlayed" : 5
+        },
+        {
+          "commanderName" : "Ashling, the Limitless",
+          "didWin" : false,
+          "openingHandSize" : 7,
+          "placement" : 4,
+          "playerName" : "Noah",
+          "resolvedColorIdentity" : [
+            "W",
+            "U",
+            "B",
+            "R",
+            "G"
+          ],
+          "triggeredAchievements" : [
+
+          ],
+          "turnOrder" : 1,
+          "turnsPlayed" : 5
+        }
+      ]
+    },
     {
       "date" : "2026-12-10T02:54:46Z",
       "durationSeconds" : 4799.988995075226,
@@ -10819,14 +10987,14 @@
           "title" : "50 Losses"
         },
         {
+          "description" : "Consecutive wins since your last loss.",
+          "id" : "winstreak",
+          "title" : "Win Streak"
+        },
+        {
           "description" : "Your longest winning streak ever.",
           "id" : "bestwinstreak",
           "title" : "Best Win Streak"
-        },
-        {
-          "description" : "Consecutive losses since your last win.",
-          "id" : "lossstreak",
-          "title" : "Loss Streak"
         },
         {
           "description" : "Your longest losing streak ever.",
@@ -10837,6 +11005,11 @@
           "description" : "Win the pod's fastest game on record.",
           "id" : "quickwin",
           "title" : "Quickest Win"
+        },
+        {
+          "description" : "Win a game in the fewest turns on record.",
+          "id" : "blitzkrieg",
+          "title" : "Blitzkrieg"
         },
         {
           "description" : "Win a remote game.",
@@ -10981,9 +11154,28 @@
       ],
       "losses" : 53,
       "name" : "Jake",
-      "totalGames" : 72,
-      "winRate" : 0.2638888888888889,
-      "wins" : 19
+      "totalGames" : 73,
+      "winRate" : 0.273972602739726,
+      "wins" : 20
+    },
+    {
+      "achievements" : [
+        {
+          "description" : "Consecutive losses since your last win.",
+          "id" : "lossstreak",
+          "title" : "Loss Streak"
+        },
+        {
+          "description" : "Your longest losing streak ever.",
+          "id" : "bestlossstreak",
+          "title" : "Worst Loss Streak"
+        }
+      ],
+      "losses" : 1,
+      "name" : "Josh",
+      "totalGames" : 1,
+      "winRate" : 0,
+      "wins" : 0
     },
     {
       "achievements" : [
@@ -10993,9 +11185,9 @@
           "title" : "5 Wins"
         },
         {
-          "description" : "Lose 25 games.",
-          "id" : "losses-25",
-          "title" : "25 Losses"
+          "description" : "Lose 50 games.",
+          "id" : "losses-50",
+          "title" : "50 Losses"
         },
         {
           "description" : "Your longest winning streak ever.",
@@ -11113,10 +11305,10 @@
           "title" : "Rat King"
         }
       ],
-      "losses" : 49,
+      "losses" : 50,
       "name" : "Justin",
-      "totalGames" : 55,
-      "winRate" : 0.10909090909090909,
+      "totalGames" : 56,
+      "winRate" : 0.10714285714285714,
       "wins" : 6
     },
     {
@@ -11201,14 +11393,14 @@
           "title" : "10 Losses"
         },
         {
-          "description" : "Consecutive wins since your last loss.",
-          "id" : "winstreak",
-          "title" : "Win Streak"
-        },
-        {
           "description" : "Your longest winning streak ever.",
           "id" : "bestwinstreak",
           "title" : "Best Win Streak"
+        },
+        {
+          "description" : "Consecutive losses since your last win.",
+          "id" : "lossstreak",
+          "title" : "Loss Streak"
         },
         {
           "description" : "Your longest losing streak ever.",
@@ -11266,10 +11458,10 @@
           "title" : "Look What the Zeus Dragged In"
         }
       ],
-      "losses" : 11,
+      "losses" : 12,
       "name" : "Max",
-      "totalGames" : 16,
-      "winRate" : 0.3125,
+      "totalGames" : 17,
+      "winRate" : 0.29411764705882354,
       "wins" : 5
     },
     {
@@ -11455,10 +11647,10 @@
           "title" : "Rat Bait"
         }
       ],
-      "losses" : 66,
+      "losses" : 67,
       "name" : "Noah",
-      "totalGames" : 88,
-      "winRate" : 0.25,
+      "totalGames" : 89,
+      "winRate" : 0.24719101123595505,
       "wins" : 22
     },
     {
@@ -11474,14 +11666,14 @@
           "title" : "25 Losses"
         },
         {
+          "description" : "Consecutive wins since your last loss.",
+          "id" : "winstreak",
+          "title" : "Win Streak"
+        },
+        {
           "description" : "Your longest winning streak ever.",
           "id" : "bestwinstreak",
           "title" : "Best Win Streak"
-        },
-        {
-          "description" : "Consecutive losses since your last win.",
-          "id" : "lossstreak",
-          "title" : "Loss Streak"
         },
         {
           "description" : "Your longest losing streak ever.",
@@ -11641,9 +11833,9 @@
       ],
       "losses" : 44,
       "name" : "Pertman",
-      "totalGames" : 82,
-      "winRate" : 0.4634146341463415,
-      "wins" : 38
+      "totalGames" : 83,
+      "winRate" : 0.46987951807228917,
+      "wins" : 39
     }
   ]
 }

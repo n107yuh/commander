@@ -22,6 +22,7 @@ export const ICON: Record<string, string> = {
   'formatdiplomat': '🌍',
   'ultimatechampion': '👑',
   'starformat': '⭐',
+  'partnersformat': '🤝',
   'winstreak': '📈',
   'bestwinstreak': '📈',
   'lossstreak': '📉',

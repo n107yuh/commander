@@ -360,6 +360,20 @@ func computeAchievementCatalog(
         isEarned: starFormatCount > 0
     ))
 
+    // Partners in Crime-mander — won a 6-player ("Partners" format) game.
+    let partnersFormatCount = partnersFormatWinCount(in: participations)
+    result.append(Achievement(
+        id: "partnersformat",
+        title: "Partners in Crime-mander",
+        description: "Win a 6-player \"Partners\" game.",
+        progress: partnersFormatCount > 0
+            ? "Earned \(partnersFormatCount) time\(partnersFormatCount == 1 ? "" : "s")"
+            : "Win a 6-player game.",
+        display: .emoji("🤝"),
+        tint: Color(red: 0.30, green: 0.60, blue: 0.55),
+        isEarned: partnersFormatCount > 0
+    ))
+
     // First Blood
     let firstBloods = firstBloodCount(in: participations)
     result.append(Achievement(
@@ -1249,7 +1263,7 @@ func computeEarnedAchievements(
     if let a = catalog.first(where: { $0.id == "blitzkrieg"       && $0.isEarned })    { result.append(a) }
     if let a = catalog.first(where: { $0.id == "snailpace"        && $0.isEarned })    { result.append(a) }
 
-    for id in ["digitalchampion", "irlchampion", "formatdiplomat", "ultimatechampion", "starformat",
+    for id in ["digitalchampion", "irlchampion", "formatdiplomat", "ultimatechampion", "starformat", "partnersformat",
                "firstblood", "comefrombehind", "botchedit", "wentlast", "pacifist", "flyonthewall", "infinitecombo", "52pickup", "hattrick", "nice",
                "nat20-win", "nat20-loss", "nat1-win", "nat1-loss", "solring1-win", "solring1-loss",
                "commanderdamagekill", "commanderdamagedeath", "dickswidth", "milledkill", "milleddeath",
@@ -1331,6 +1345,17 @@ func perGameTriggeredAchievements(for participation: GameParticipant) -> [Achiev
             progress: "Earned this game",
             display: .emoji("⭐"),
             tint: Color(red: 0.85, green: 0.70, blue: 0.20), isEarned: true
+        ))
+    }
+
+    // Partners in Crime-mander — won a 6-player ("Partners" format) game.
+    if participation.didWin && allParts.count == 6 {
+        result.append(Achievement(
+            id: "partnersformat", title: "Partners in Crime-mander",
+            description: "Win a 6-player \"Partners\" game.",
+            progress: "Earned this game",
+            display: .emoji("🤝"),
+            tint: Color(red: 0.30, green: 0.60, blue: 0.55), isEarned: true
         ))
     }
 
@@ -1915,6 +1940,10 @@ private func firstBloodCount(in participations: [GameParticipant]) -> Int {
 
 private func starFormatWinCount(in participations: [GameParticipant]) -> Int {
     participations.filter { $0.didWin && ($0.game?.participants.count ?? 0) == 5 }.count
+}
+
+private func partnersFormatWinCount(in participations: [GameParticipant]) -> Int {
+    participations.filter { $0.didWin && ($0.game?.participants.count ?? 0) == 6 }.count
 }
 
 private func botchedItCount(in participations: [GameParticipant]) -> Int {

@@ -77,6 +77,12 @@ const TITLE_OVERRIDE: Record<string, string> = {
   'commanderdamagekill': 'Commander Keen',
 }
 
+// Same idea for descriptions: pills show the app-exported text, so override it here when the
+// website's wording differs.
+const DESCRIPTION_OVERRIDE: Record<string, string> = {
+  'starformat': 'Win a 5-player "Star" game.',
+}
+
 export function AchievementPill({ a, count }: { a: AchievementData; count?: number }) {
   const icon = LOSS_TIER_EMOJI[a.id] ?? ICON[a.id] ?? '🏆'
   const title = TITLE_OVERRIDE[a.id] ?? a.title
@@ -97,7 +103,7 @@ export function AchievementPill({ a, count }: { a: AchievementData; count?: numb
         <span>{title}{count && count >= 2 ? ` ×${count}` : ''}</span>
       </span>
       <span className="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 hidden group-hover/pill:block w-56 z-20 rounded-md bg-slate-950 border border-slate-700 px-2.5 py-1.5 text-xs leading-snug text-slate-200 shadow-lg whitespace-normal">
-        <span className="font-semibold text-white">{title}</span> — {a.description}
+        <span className="font-semibold text-white">{title}</span> — {DESCRIPTION_OVERRIDE[a.id] ?? a.description}
       </span>
     </span>
   )

@@ -9,6 +9,7 @@
 // for every game.
 import type { GameData, ParticipantData } from './types'
 import { formatDuration, participantsWithCommander } from './format'
+import { isShownAchievement } from './hiddenAchievements'
 
 export interface CatalogAchievement {
   id: string
@@ -625,7 +626,7 @@ function buildCatalog(games: GameData[], asc: Dated[], desc: Dated[], playerName
     })
   }
 
-  return result.map(a => ({ ...a, progress: clean(a.progress) }))
+  return result.filter(isShownAchievement).map(a => ({ ...a, progress: clean(a.progress) }))
 }
 
 export function computePlayerAchievementCatalog(games: GameData[], playerName: string): CatalogAchievement[] {
@@ -642,7 +643,7 @@ export function computeCommanderAchievementCatalog(games: GameData[], commanderN
 
 // Static reference list of every achievement type, for the standalone
 // /achievements catalog page — titles/descriptions only, no per-player state.
-export const ACHIEVEMENT_REFERENCE: { id: string; title: string; description: string; category: string }[] = [
+const ALL_ACHIEVEMENT_REFERENCE: { id: string; title: string; description: string; category: string }[] = [
   ...[5, 10, 25, 50].map(n => ({ id: `wins-${n}`, title: `${n} Wins`, description: `Win ${n} games.`, category: 'Win Milestones' })),
   ...[5, 10, 25, 50].map(n => ({ id: `losses-${n}`, title: `${n} Losses`, description: `Lose ${n} games.`, category: 'Loss Milestones' })),
   { id: 'winstreak', title: 'Win Streak', description: 'Consecutive wins since the last loss.', category: 'Streaks' },
@@ -708,3 +709,5 @@ export const ACHIEVEMENT_REFERENCE: { id: string; title: string; description: st
   { id: 'ratbait', title: 'Rat Bait', description: 'Take the most collective rat damage across all games.', category: 'Individual' },
   { id: 'max-zeus', title: 'Look What the Zeus Dragged In', description: 'Max graces the table with his presence.', category: 'Individual' },
 ]
+
+export const ACHIEVEMENT_REFERENCE = ALL_ACHIEVEMENT_REFERENCE.filter(isShownAchievement)

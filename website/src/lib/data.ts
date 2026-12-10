@@ -3,6 +3,7 @@ import fs from 'fs'
 import path from 'path'
 import type { ExportData, GameData, PlayerData } from './types'
 import { commanderLabel, participantsWithCommander } from './format'
+import { isShownAchievement } from './hiddenAchievements'
 
 export { formatWinRate, formatDate, formatTime, formatDuration, commanderLabel, placementLabel, participantsWithCommander } from './format'
 
@@ -10,7 +11,13 @@ export const loadData = cache((): ExportData => {
   try {
     const filePath = path.join(process.cwd(), 'public', 'data', 'export.json')
     const raw = fs.readFileSync(filePath, 'utf-8')
-    return JSON.parse(raw) as ExportData
+    const data = JSON.parse(raw) as ExportData
+    // Drop retired achievements here so no page (pills included) has to know about them.
+    for (const player of data.players) player.achievements = player.achievements.filter(isShownAchievement)
+    for (const game of data.games) {
+      for (const p of game.participants) p.triggeredAchievements = p.triggeredAchievements.filter(isShownAchievement)
+    }
+    return data
   } catch {
     return { exportedAt: '', players: [], commanders: [], games: [] }
   }

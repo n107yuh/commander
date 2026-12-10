@@ -340,7 +340,7 @@ function buildCatalog(games: GameData[], asc: Dated[], desc: Dated[], playerName
   result.push({
     id: 'starformat', title: 'You Get A Stars', description: 'Win a 5-player "Star" game.', category: 'Format & Champion',
     isEarned: starFormatWins.length > 0,
-    progress: starFormatWins.length > 0 ? `Earned ${starFormatWins.length} time${starFormatWins.length === 1 ? '' : 's'}` : 'Win a 5-player game.',
+    progress: starFormatWins.length > 0 ? `Earned ${starFormatWins.length} time${starFormatWins.length === 1 ? '' : 's'}` : 'Win a 5-player "Star" game.',
     earnedDate: starFormatWins.length > 0 ? starFormatWins[0].date : null,
   })
 

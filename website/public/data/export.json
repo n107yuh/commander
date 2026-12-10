@@ -1268,6 +1268,13 @@
       "wins" : 0
     },
     {
+      "colorIdentity" : [
+        "B"
+      ],
+      "imageURLs" : [
+        "https:\/\/cards.scryfall.io\/normal\/front\/8\/5\/85eaf5e7-77dc-4842-a70c-ce4ac7f724df.jpg?1783906617",
+        "https:\/\/cards.scryfall.io\/normal\/back\/8\/5\/85eaf5e7-77dc-4842-a70c-ce4ac7f724df.jpg?1783906617"
+      ],
       "losses" : 0,
       "name" : "Sephiroth, Fabled SOLDIER \/\/ Sephiroth, One-Winged Angel",
       "totalGames" : 1,
@@ -1720,7 +1727,7 @@
       "wins" : 1
     }
   ],
-  "exportedAt" : "2026-12-05T05:54:40Z",
+  "exportedAt" : "2026-12-10T02:42:12Z",
   "games" : [
     {
       "date" : "2026-12-05T04:30:49Z",
@@ -1734,6 +1741,9 @@
           "openingHandSize" : 7,
           "placement" : 0,
           "playerName" : "Jake",
+          "resolvedColorIdentity" : [
+            "B"
+          ],
           "triggeredAchievements" : [
             {
               "description" : "Roll a natural 20 at the start of the game and win.",

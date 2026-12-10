@@ -270,9 +270,9 @@
       "imageURLs" : [
         "https:\/\/cards.scryfall.io\/normal\/front\/b\/f\/bf5e0a50-304c-4b3f-b5f7-1ca1213c0282.jpg?1783914672"
       ],
-      "losses" : 2,
+      "losses" : 3,
       "name" : "Danny Pink",
-      "totalGames" : 2,
+      "totalGames" : 3,
       "winRate" : 0,
       "wins" : 0
     },
@@ -393,9 +393,9 @@
       "imageURLs" : [
         "https:\/\/cards.scryfall.io\/normal\/front\/6\/9\/699efb9e-2649-432b-8b2d-10775114c314.jpg?1783908919"
       ],
-      "losses" : 1,
+      "losses" : 2,
       "name" : "Fynn, the Fangbearer",
-      "totalGames" : 1,
+      "totalGames" : 2,
       "winRate" : 0,
       "wins" : 0
     },
@@ -434,10 +434,10 @@
       "imageURLs" : [
         "https:\/\/cards.scryfall.io\/normal\/front\/8\/a\/8ae6fc26-cfad-4da8-98d9-49c27c24d293.jpg?1730489128"
       ],
-      "losses" : 7,
+      "losses" : 8,
       "name" : "Giada, Font of Hope",
-      "totalGames" : 9,
-      "winRate" : 0.2222222222222222,
+      "totalGames" : 10,
+      "winRate" : 0.2,
       "wins" : 2
     },
     {
@@ -606,9 +606,9 @@
       ],
       "losses" : 3,
       "name" : "Jennifer Walters \/\/ The Sensational She-Hulk",
-      "totalGames" : 5,
-      "winRate" : 0.4,
-      "wins" : 2
+      "totalGames" : 6,
+      "winRate" : 0.5,
+      "wins" : 3
     },
     {
       "colorIdentity" : [
@@ -1357,10 +1357,10 @@
       "imageURLs" : [
         "https:\/\/cards.scryfall.io\/normal\/front\/f\/a\/fa1b63ce-47d3-4633-9062-3fecd810e85f.jpg?1783910989"
       ],
-      "losses" : 2,
+      "losses" : 3,
       "name" : "The Capitoline Triad",
-      "totalGames" : 4,
-      "winRate" : 0.5,
+      "totalGames" : 5,
+      "winRate" : 0.4,
       "wins" : 2
     },
     {
@@ -1727,8 +1727,130 @@
       "wins" : 1
     }
   ],
-  "exportedAt" : "2026-12-10T02:42:12Z",
+  "exportedAt" : "2026-12-10T04:15:36Z",
   "games" : [
+    {
+      "date" : "2026-12-10T02:54:46Z",
+      "durationSeconds" : 4799.988995075226,
+      "isInPerson" : false,
+      "notes" : "Max rolled a nat 20. Noah tried to give Justin 5 poison counters but Max hit [[Fynn, the Fangbearer]] with a [[Path to Exile]]. Josh M joined and we made a big old party with all 6 pod members. Justin killed Noah so that Max could win the game for seemingly no reason",
+      "participants" : [
+        {
+          "commanderName" : "Jennifer Walters \/\/ The Sensational She-Hulk",
+          "didWin" : true,
+          "openingHandSize" : 7,
+          "placement" : 0,
+          "playerName" : "Max",
+          "resolvedColorIdentity" : [
+            "W",
+            "G"
+          ],
+          "triggeredAchievements" : [
+            {
+              "description" : "Win 5 games.",
+              "id" : "wins-5",
+              "title" : "5 Wins"
+            },
+            {
+              "description" : "Consecutive wins since your last loss.",
+              "id" : "winstreak",
+              "title" : "Win Streak"
+            },
+            {
+              "description" : "Win a 5-player game.",
+              "id" : "starformat",
+              "title" : "You Get A Stars"
+            },
+            {
+              "description" : "Roll a natural 20 at the start of the game and win.",
+              "id" : "nat20-win",
+              "title" : "Critical Success"
+            },
+            {
+              "description" : "Win a game after going first.",
+              "id" : "firstblood",
+              "title" : "First Blood"
+            },
+            {
+              "description" : "Win a remote game.",
+              "id" : "digitalchampion",
+              "title" : "Digital Champion"
+            },
+            {
+              "description" : "Max graces the table with their presence.",
+              "id" : "max-zeus",
+              "title" : "Look What the Zeus Dragged In"
+            }
+          ],
+          "turnOrder" : 0,
+          "turnsPlayed" : 7
+        },
+        {
+          "commanderName" : "Giada, Font of Hope",
+          "didWin" : false,
+          "openingHandSize" : 7,
+          "placement" : 1,
+          "playerName" : "Jake",
+          "resolvedColorIdentity" : [
+            "W"
+          ],
+          "triggeredAchievements" : [
+            {
+              "description" : "Consecutive losses since your last win.",
+              "id" : "lossstreak",
+              "title" : "Loss Streak"
+            }
+          ],
+          "turnOrder" : 1,
+          "turnsPlayed" : 7
+        },
+        {
+          "commanderName" : "Danny Pink",
+          "didWin" : false,
+          "openingHandSize" : 7,
+          "placement" : 2,
+          "playerName" : "Justin",
+          "resolvedColorIdentity" : [
+            "U"
+          ],
+          "triggeredAchievements" : [
+
+          ],
+          "turnOrder" : 4,
+          "turnsPlayed" : 7
+        },
+        {
+          "commanderName" : "Fynn, the Fangbearer",
+          "didWin" : false,
+          "openingHandSize" : 7,
+          "placement" : 3,
+          "playerName" : "Noah",
+          "resolvedColorIdentity" : [
+            "G"
+          ],
+          "triggeredAchievements" : [
+
+          ],
+          "turnOrder" : 2,
+          "turnsPlayed" : 7
+        },
+        {
+          "commanderName" : "The Capitoline Triad",
+          "didWin" : false,
+          "openingHandSize" : 7,
+          "placement" : 4,
+          "playerName" : "Pertman",
+          "resolvedColorIdentity" : [
+
+          ],
+          "triggeredAchievements" : [
+
+          ],
+          "turnOrder" : 3,
+          "turnsPlayed" : 5
+        }
+      ]
+    },
     {
       "date" : "2026-12-05T04:30:49Z",
       "durationSeconds" : 4922.963582992554,
@@ -10697,14 +10819,14 @@
           "title" : "50 Losses"
         },
         {
-          "description" : "Consecutive wins since your last loss.",
-          "id" : "winstreak",
-          "title" : "Win Streak"
-        },
-        {
           "description" : "Your longest winning streak ever.",
           "id" : "bestwinstreak",
           "title" : "Best Win Streak"
+        },
+        {
+          "description" : "Consecutive losses since your last win.",
+          "id" : "lossstreak",
+          "title" : "Loss Streak"
         },
         {
           "description" : "Your longest losing streak ever.",
@@ -10857,10 +10979,10 @@
           "title" : "Taste the Rainbow"
         }
       ],
-      "losses" : 52,
+      "losses" : 53,
       "name" : "Jake",
-      "totalGames" : 71,
-      "winRate" : 0.2676056338028169,
+      "totalGames" : 72,
+      "winRate" : 0.2638888888888889,
       "wins" : 19
     },
     {
@@ -10991,10 +11113,10 @@
           "title" : "Rat King"
         }
       ],
-      "losses" : 48,
+      "losses" : 49,
       "name" : "Justin",
-      "totalGames" : 54,
-      "winRate" : 0.1111111111111111,
+      "totalGames" : 55,
+      "winRate" : 0.10909090909090909,
       "wins" : 6
     },
     {
@@ -11069,19 +11191,24 @@
     {
       "achievements" : [
         {
+          "description" : "Win 5 games.",
+          "id" : "wins-5",
+          "title" : "5 Wins"
+        },
+        {
           "description" : "Lose 10 games.",
           "id" : "losses-10",
           "title" : "10 Losses"
         },
         {
+          "description" : "Consecutive wins since your last loss.",
+          "id" : "winstreak",
+          "title" : "Win Streak"
+        },
+        {
           "description" : "Your longest winning streak ever.",
           "id" : "bestwinstreak",
           "title" : "Best Win Streak"
-        },
-        {
-          "description" : "Consecutive losses since your last win.",
-          "id" : "lossstreak",
-          "title" : "Loss Streak"
         },
         {
           "description" : "Your longest losing streak ever.",
@@ -11104,6 +11231,11 @@
           "title" : "Format Diplomat"
         },
         {
+          "description" : "Win a 5-player game.",
+          "id" : "starformat",
+          "title" : "You Get A Stars"
+        },
+        {
           "description" : "Win a game after going first.",
           "id" : "firstblood",
           "title" : "First Blood"
@@ -11112,6 +11244,11 @@
           "description" : "Play an entire game without attacking another player.",
           "id" : "pacifist",
           "title" : "Pacifist"
+        },
+        {
+          "description" : "Roll a natural 20 at the start of the game and win.",
+          "id" : "nat20-win",
+          "title" : "Critical Success"
         },
         {
           "description" : "Roll a natural 1 at the start of the game and lose.",
@@ -11131,9 +11268,9 @@
       ],
       "losses" : 11,
       "name" : "Max",
-      "totalGames" : 15,
-      "winRate" : 0.26666666666666666,
-      "wins" : 4
+      "totalGames" : 16,
+      "winRate" : 0.3125,
+      "wins" : 5
     },
     {
       "achievements" : [
@@ -11318,10 +11455,10 @@
           "title" : "Rat Bait"
         }
       ],
-      "losses" : 65,
+      "losses" : 66,
       "name" : "Noah",
-      "totalGames" : 87,
-      "winRate" : 0.25287356321839083,
+      "totalGames" : 88,
+      "winRate" : 0.25,
       "wins" : 22
     },
     {
@@ -11502,10 +11639,10 @@
           "title" : "WAIT!"
         }
       ],
-      "losses" : 43,
+      "losses" : 44,
       "name" : "Pertman",
-      "totalGames" : 81,
-      "winRate" : 0.4691358024691358,
+      "totalGames" : 82,
+      "winRate" : 0.4634146341463415,
       "wins" : 38
     }
   ]

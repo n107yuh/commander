@@ -151,10 +151,10 @@
       "imageURLs" : [
         "https:\/\/cards.scryfall.io\/normal\/front\/2\/4\/246a7176-98bc-4f54-aa61-38747420f178.jpg?1783912422"
       ],
-      "losses" : 2,
+      "losses" : 3,
       "name" : "Caesar, Legion's Emperor",
-      "totalGames" : 4,
-      "winRate" : 0.5,
+      "totalGames" : 5,
+      "winRate" : 0.4,
       "wins" : 2
     },
     {
@@ -231,9 +231,9 @@
       ],
       "losses" : 2,
       "name" : "Cloud, Ex-SOLDIER",
-      "totalGames" : 3,
-      "winRate" : 0.3333333333333333,
-      "wins" : 1
+      "totalGames" : 4,
+      "winRate" : 0.5,
+      "wins" : 2
     },
     {
       "colorIdentity" : [
@@ -1104,9 +1104,9 @@
       "imageURLs" : [
         "https:\/\/cards.scryfall.io\/normal\/front\/5\/5\/55707746-da6e-46e5-a5ca-7ac843fdc38e.jpg?1783911298"
       ],
-      "losses" : 1,
+      "losses" : 2,
       "name" : "Phelia, Exuberant Shepherd",
-      "totalGames" : 1,
+      "totalGames" : 2,
       "winRate" : 0,
       "wins" : 0
     },
@@ -1295,6 +1295,13 @@
       "wins" : 2
     },
     {
+      "colorIdentity" : [
+        "G",
+        "U"
+      ],
+      "imageURLs" : [
+        "https:\/\/cards.scryfall.io\/normal\/front\/f\/c\/fc0474b7-3d32-49b4-80c7-822de6cdbfa6.jpg?1783906341"
+      ],
       "losses" : 1,
       "name" : "Sin, Unending Cataclysm",
       "totalGames" : 1,
@@ -1379,9 +1386,9 @@
       "imageURLs" : [
         "https:\/\/cards.scryfall.io\/normal\/front\/5\/5\/55c9e915-9cee-45c3-96aa-9dfd5a600d0a.jpg?1783913387"
       ],
-      "losses" : 3,
+      "losses" : 4,
       "name" : "The Celestial Toymaker",
-      "totalGames" : 3,
+      "totalGames" : 4,
       "winRate" : 0,
       "wins" : 0
     },
@@ -1734,8 +1741,104 @@
       "wins" : 1
     }
   ],
-  "exportedAt" : "2026-12-19T04:31:43Z",
+  "exportedAt" : "2026-12-19T06:34:30Z",
   "games" : [
+    {
+      "date" : "2026-12-19T04:35:08Z",
+      "durationSeconds" : 7035.705640077591,
+      "isInPerson" : false,
+      "notes" : "On the initial rolls for turn order, Jake won with an 8. Pertman made so many gay faeries. Pertman played this game under protest after Jake gave Noah 3 cards with [[Tataru Taru]]. Jake played an [[Austere Command]] to remove all of Noah’s artifacts, which was devastating. Justin played new artifacts. Noah then played his own [[Austere Command]] to remove those new artifacts and everyone else’s enchantments, essentially resetting the entire game. Jake didn’t know who to attack\/kill between Noah and Pertman, so he was going to roll a d20 to figure out who to kill. Noah was given the choice of odds or evens, and flipped a coin to pick. He flipped tails to choose even, and Jake rolled a 19 and killed Pertman. Pertman rolled a keyword die to determine how to block to either help Jake or help Noah. Noah killed Jake with commander damage.",
+      "participants" : [
+        {
+          "commanderName" : "Cloud, Ex-SOLDIER",
+          "didWin" : true,
+          "openingHandSize" : 7,
+          "placement" : 0,
+          "playerName" : "Noah",
+          "resolvedColorIdentity" : [
+            "W",
+            "R",
+            "G"
+          ],
+          "triggeredAchievements" : [
+            {
+              "description" : "Consecutive wins since your last loss.",
+              "id" : "winstreak",
+              "title" : "Win Streak"
+            },
+            {
+              "description" : "Win a remote game.",
+              "id" : "digitalchampion",
+              "title" : "Digital Champion"
+            },
+            {
+              "description" : "Eliminate another player with 21+ commander damage.",
+              "id" : "commanderdamagekill",
+              "title" : "Commander Damage!"
+            }
+          ],
+          "turnOrder" : 2,
+          "turnsPlayed" : 11
+        },
+        {
+          "commanderName" : "Phelia, Exuberant Shepherd",
+          "didWin" : false,
+          "openingHandSize" : 7,
+          "placement" : 1,
+          "playerName" : "Jake",
+          "resolvedColorIdentity" : [
+            "W"
+          ],
+          "triggeredAchievements" : [
+            {
+              "description" : "Get eliminated by 21+ commander damage.",
+              "id" : "commanderdamagedeath",
+              "title" : "Life Totals Don't Matter"
+            }
+          ],
+          "turnOrder" : 0,
+          "turnsPlayed" : 11
+        },
+        {
+          "commanderName" : "Caesar, Legion's Emperor",
+          "didWin" : false,
+          "openingHandSize" : 7,
+          "placement" : 2,
+          "playerName" : "Pertman",
+          "resolvedColorIdentity" : [
+            "W",
+            "B",
+            "R"
+          ],
+          "triggeredAchievements" : [
+
+          ],
+          "turnOrder" : 3,
+          "turnsPlayed" : 10
+        },
+        {
+          "commanderName" : "The Celestial Toymaker",
+          "didWin" : false,
+          "openingHandSize" : 7,
+          "placement" : 3,
+          "playerName" : "Justin",
+          "resolvedColorIdentity" : [
+            "W",
+            "U",
+            "B"
+          ],
+          "triggeredAchievements" : [
+            {
+              "description" : "Consecutive losses since your last win.",
+              "id" : "lossstreak",
+              "title" : "Loss Streak"
+            }
+          ],
+          "turnOrder" : 1,
+          "turnsPlayed" : 9
+        }
+      ]
+    },
     {
       "date" : "2026-12-19T03:25:33Z",
       "durationSeconds" : 3944.140911102295,
@@ -1778,6 +1881,10 @@
           "openingHandSize" : 7,
           "placement" : 1,
           "playerName" : "Jake",
+          "resolvedColorIdentity" : [
+            "U",
+            "G"
+          ],
           "triggeredAchievements" : [
             {
               "description" : "Consecutive losses since your last win.",
@@ -11340,10 +11447,10 @@
           "title" : "Taste the Rainbow"
         }
       ],
-      "losses" : 54,
+      "losses" : 55,
       "name" : "Jake",
-      "totalGames" : 75,
-      "winRate" : 0.28,
+      "totalGames" : 76,
+      "winRate" : 0.27631578947368424,
       "wins" : 21
     },
     {
@@ -11359,14 +11466,14 @@
           "title" : "50 Losses"
         },
         {
-          "description" : "Consecutive wins since your last loss.",
-          "id" : "winstreak",
-          "title" : "Win Streak"
-        },
-        {
           "description" : "Your longest winning streak ever.",
           "id" : "bestwinstreak",
           "title" : "Best Win Streak"
+        },
+        {
+          "description" : "Consecutive losses since your last win.",
+          "id" : "lossstreak",
+          "title" : "Loss Streak"
         },
         {
           "description" : "Your longest losing streak ever.",
@@ -11474,10 +11581,10 @@
           "title" : "Rat King"
         }
       ],
-      "losses" : 51,
+      "losses" : 52,
       "name" : "Justin",
-      "totalGames" : 58,
-      "winRate" : 0.1206896551724138,
+      "totalGames" : 59,
+      "winRate" : 0.11864406779661017,
       "wins" : 7
     },
     {
@@ -11646,14 +11753,14 @@
           "title" : "50 Losses"
         },
         {
+          "description" : "Consecutive wins since your last loss.",
+          "id" : "winstreak",
+          "title" : "Win Streak"
+        },
+        {
           "description" : "Your longest winning streak ever.",
           "id" : "bestwinstreak",
           "title" : "Best Win Streak"
-        },
-        {
-          "description" : "Consecutive losses since your last win.",
-          "id" : "lossstreak",
-          "title" : "Loss Streak"
         },
         {
           "description" : "Your longest losing streak ever.",
@@ -11818,9 +11925,9 @@
       ],
       "losses" : 68,
       "name" : "Noah",
-      "totalGames" : 90,
-      "winRate" : 0.24444444444444444,
-      "wins" : 22
+      "totalGames" : 91,
+      "winRate" : 0.25274725274725274,
+      "wins" : 23
     },
     {
       "achievements" : [
@@ -12005,10 +12112,10 @@
           "title" : "WAIT!"
         }
       ],
-      "losses" : 46,
+      "losses" : 47,
       "name" : "Pertman",
-      "totalGames" : 85,
-      "winRate" : 0.4588235294117647,
+      "totalGames" : 86,
+      "winRate" : 0.45348837209302323,
       "wins" : 39
     }
   ]

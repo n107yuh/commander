@@ -1606,6 +1606,12 @@
       "wins" : 0
     },
     {
+      "colorIdentity" : [
+        "U"
+      ],
+      "imageURLs" : [
+        "https:\/\/cards.scryfall.io\/normal\/front\/8\/9\/893254c7-64cc-4cb9-b79f-2c41a8935ea0.jpg?1783907900"
+      ],
       "losses" : 0,
       "name" : "Vnwxt, Verbose Host",
       "totalGames" : 1,
@@ -1748,13 +1754,13 @@
       "wins" : 1
     }
   ],
-  "exportedAt" : "2026-12-24T06:14:14Z",
+  "exportedAt" : "2026-12-24T06:19:00Z",
   "games" : [
     {
       "date" : "2026-12-24T05:23:01Z",
       "durationSeconds" : 3044.270977973938,
       "isInPerson" : false,
-      "notes" : "Pertman admitted to mana weaving. Justin played [[Doomsday]] and Pertman let it resolve. Pertman milled Justin almost immediately after. Noah ult’ed with [[Gideon, Ally of Zendikar]]. Pertman milled Noah.",
+      "notes" : "Pertman admitted to mana weaving. Justin played [[Doomsday]] and Pertman let it resolve. Pertman milled Justin almost immediately after. Noah ult’ed with 1 planeswalker. Pertman milled Noah.",
       "participants" : [
         {
           "commanderName" : "Vnwxt, Verbose Host",
@@ -1762,6 +1768,9 @@
           "openingHandSize" : 7,
           "placement" : 0,
           "playerName" : "Pertman",
+          "resolvedColorIdentity" : [
+            "U"
+          ],
           "triggeredAchievements" : [
             {
               "description" : "Win a remote game.",
@@ -1785,7 +1794,11 @@
             "G"
           ],
           "triggeredAchievements" : [
-
+            {
+              "description" : "Use a planeswalker's ultimate ability.",
+              "id" : "planeswalkerult",
+              "title" : "Unlimited Power!"
+            }
           ],
           "turnOrder" : 0,
           "turnsPlayed" : 7

@@ -11,9 +11,9 @@
       ],
       "losses" : 2,
       "name" : "Anikthea, Hand of Erebos",
-      "totalGames" : 2,
-      "winRate" : 0,
-      "wins" : 0
+      "totalGames" : 3,
+      "winRate" : 0.3333333333333333,
+      "wins" : 1
     },
     {
       "colorIdentity" : [
@@ -532,9 +532,9 @@
       "imageURLs" : [
         "https:\/\/cards.scryfall.io\/normal\/front\/e\/e\/ee228dcc-3170-4c24-80bc-28bcee07cb43.jpg?1673481644"
       ],
-      "losses" : 2,
+      "losses" : 3,
       "name" : "Henzie \"Toolbox\" Torre",
-      "totalGames" : 2,
+      "totalGames" : 3,
       "winRate" : 0,
       "wins" : 0
     },
@@ -1177,9 +1177,9 @@
       "imageURLs" : [
         "https:\/\/cards.scryfall.io\/normal\/front\/c\/d\/cdb53ce7-845c-4c62-98a9-4fc33c67a07b.jpg?1783916509"
       ],
-      "losses" : 4,
+      "losses" : 5,
       "name" : "Rocco, Street Chef",
-      "totalGames" : 4,
+      "totalGames" : 5,
       "winRate" : 0,
       "wins" : 0
     },
@@ -1741,8 +1741,90 @@
       "wins" : 1
     }
   ],
-  "exportedAt" : "2026-12-19T06:34:30Z",
+  "exportedAt" : "2026-12-24T05:15:38Z",
   "games" : [
+    {
+      "date" : "2026-12-24T04:16:07Z",
+      "durationSeconds" : 3543.2827270030975,
+      "isInPerson" : false,
+      "notes" : "This game was played in honor of Justin’s 39th birthday. The commanders in this game represented all possible 3-color combinations including green and without blue. Noah’s decklist got all fucked up somehow, and he played [[Rampant Growth]] to fetch a basic but had no basic lands in his deck (even though the decklist said he had 3 basics). He wound up taking out a [[Prismatic Vista]] and a [[Shared Roots]] and replaced them with a mountain and a swamp respectively. Noah played a [[Bane of Progress]] which wiped Pertman’s board and came in with 12 +1\/+1 counters. Noah scooped to Pertman so we could play another game, and it was honorable.",
+      "participants" : [
+        {
+          "commanderName" : "Anikthea, Hand of Erebos",
+          "didWin" : true,
+          "openingHandSize" : 7,
+          "placement" : 0,
+          "playerName" : "Pertman",
+          "resolvedColorIdentity" : [
+            "W",
+            "B",
+            "G"
+          ],
+          "triggeredAchievements" : [
+            {
+              "description" : "Consecutive wins since your last loss.",
+              "id" : "winstreak",
+              "title" : "Win Streak"
+            },
+            {
+              "description" : "Play 500 total turns.",
+              "id" : "turns-500",
+              "title" : "500 Turns"
+            },
+            {
+              "description" : "Win a game after going first.",
+              "id" : "firstblood",
+              "title" : "First Blood"
+            },
+            {
+              "description" : "Win a remote game.",
+              "id" : "digitalchampion",
+              "title" : "Digital Champion"
+            }
+          ],
+          "turnOrder" : 0,
+          "turnsPlayed" : 9
+        },
+        {
+          "commanderName" : "Henzie \"Toolbox\" Torre",
+          "didWin" : false,
+          "openingHandSize" : 7,
+          "placement" : 1,
+          "playerName" : "Noah",
+          "resolvedColorIdentity" : [
+            "B",
+            "R",
+            "G"
+          ],
+          "triggeredAchievements" : [
+            {
+              "description" : "Consecutive losses since your last win.",
+              "id" : "lossstreak",
+              "title" : "Loss Streak"
+            }
+          ],
+          "turnOrder" : 2,
+          "turnsPlayed" : 8
+        },
+        {
+          "commanderName" : "Rocco, Street Chef",
+          "didWin" : false,
+          "openingHandSize" : 7,
+          "placement" : 2,
+          "playerName" : "Justin",
+          "resolvedColorIdentity" : [
+            "W",
+            "R",
+            "G"
+          ],
+          "triggeredAchievements" : [
+
+          ],
+          "turnOrder" : 1,
+          "turnsPlayed" : 8
+        }
+      ]
+    },
     {
       "date" : "2026-12-19T04:35:08Z",
       "durationSeconds" : 7035.705640077591,
@@ -11581,10 +11663,10 @@
           "title" : "Rat King"
         }
       ],
-      "losses" : 52,
+      "losses" : 53,
       "name" : "Justin",
-      "totalGames" : 59,
-      "winRate" : 0.11864406779661017,
+      "totalGames" : 60,
+      "winRate" : 0.11666666666666667,
       "wins" : 7
     },
     {
@@ -11753,14 +11835,14 @@
           "title" : "50 Losses"
         },
         {
-          "description" : "Consecutive wins since your last loss.",
-          "id" : "winstreak",
-          "title" : "Win Streak"
-        },
-        {
           "description" : "Your longest winning streak ever.",
           "id" : "bestwinstreak",
           "title" : "Best Win Streak"
+        },
+        {
+          "description" : "Consecutive losses since your last win.",
+          "id" : "lossstreak",
+          "title" : "Loss Streak"
         },
         {
           "description" : "Your longest losing streak ever.",
@@ -11923,10 +12005,10 @@
           "title" : "Rat Bait"
         }
       ],
-      "losses" : 68,
+      "losses" : 69,
       "name" : "Noah",
-      "totalGames" : 91,
-      "winRate" : 0.25274725274725274,
+      "totalGames" : 92,
+      "winRate" : 0.25,
       "wins" : 23
     },
     {
@@ -11942,14 +12024,14 @@
           "title" : "25 Losses"
         },
         {
+          "description" : "Consecutive wins since your last loss.",
+          "id" : "winstreak",
+          "title" : "Win Streak"
+        },
+        {
           "description" : "Your longest winning streak ever.",
           "id" : "bestwinstreak",
           "title" : "Best Win Streak"
-        },
-        {
-          "description" : "Consecutive losses since your last win.",
-          "id" : "lossstreak",
-          "title" : "Loss Streak"
         },
         {
           "description" : "Your longest losing streak ever.",
@@ -12092,9 +12174,9 @@
           "title" : "75 Games"
         },
         {
-          "description" : "Play 250 total turns.",
-          "id" : "turns-250",
-          "title" : "250 Turns"
+          "description" : "Play 500 total turns.",
+          "id" : "turns-500",
+          "title" : "500 Turns"
         },
         {
           "description" : "Play 5+ distinct commanders.",
@@ -12114,9 +12196,9 @@
       ],
       "losses" : 47,
       "name" : "Pertman",
-      "totalGames" : 86,
-      "winRate" : 0.45348837209302323,
-      "wins" : 39
+      "totalGames" : 87,
+      "winRate" : 0.45977011494252873,
+      "wins" : 40
     }
   ]
 }

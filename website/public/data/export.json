@@ -1754,7 +1754,7 @@
       "wins" : 1
     }
   ],
-  "exportedAt" : "2026-12-24T06:19:00Z",
+  "exportedAt" : "2026-12-24T06:25:24Z",
   "games" : [
     {
       "date" : "2026-12-24T05:23:01Z",
@@ -1772,6 +1772,11 @@
             "U"
           ],
           "triggeredAchievements" : [
+            {
+              "description" : "Eliminate another player by milling out their deck.",
+              "id" : "milledkill",
+              "title" : "Milled 'em To A Pulp"
+            },
             {
               "description" : "Win a remote game.",
               "id" : "digitalchampion",
@@ -1794,6 +1799,11 @@
             "G"
           ],
           "triggeredAchievements" : [
+            {
+              "description" : "Get eliminated by being milled out of cards.",
+              "id" : "milleddeath",
+              "title" : "Library Card: Declined"
+            },
             {
               "description" : "Use a planeswalker's ultimate ability.",
               "id" : "planeswalkerult",
@@ -1819,6 +1829,11 @@
               "description" : "Go last and finish last.",
               "id" : "wentlast",
               "title" : "Doomed From The Start"
+            },
+            {
+              "description" : "Get eliminated by being milled out of cards.",
+              "id" : "milleddeath",
+              "title" : "Library Card: Declined"
             }
           ],
           "turnOrder" : 2,
@@ -12048,6 +12063,11 @@
           "title" : "Milled 'em To A Pulp"
         },
         {
+          "description" : "Get eliminated by being milled out of cards.",
+          "id" : "milleddeath",
+          "title" : "Library Card: Declined"
+        },
+        {
           "description" : "Get eliminated by 10 poison counters.",
           "id" : "poisondeath",
           "title" : "Inconceivable!"
@@ -12230,6 +12250,11 @@
           "description" : "Get eliminated by 21+ commander damage.",
           "id" : "commanderdamagedeath",
           "title" : "Life Totals Don't Matter"
+        },
+        {
+          "description" : "Eliminate another player by milling out their deck.",
+          "id" : "milledkill",
+          "title" : "Milled 'em To A Pulp"
         },
         {
           "description" : "Get eliminated by being milled out of cards.",

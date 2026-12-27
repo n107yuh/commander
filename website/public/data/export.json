@@ -168,9 +168,9 @@
       ],
       "losses" : 8,
       "name" : "Captain America, Team Leader",
-      "totalGames" : 9,
-      "winRate" : 0.1111111111111111,
-      "wins" : 1
+      "totalGames" : 10,
+      "winRate" : 0.2,
+      "wins" : 2
     },
     {
       "losses" : 0,
@@ -489,9 +489,9 @@
       "imageURLs" : [
         "https:\/\/cards.scryfall.io\/normal\/front\/e\/7\/e738e675-4fd1-4bc3-97f5-71d0e2fc3f2e.jpg?1783913937"
       ],
-      "losses" : 3,
+      "losses" : 4,
       "name" : "Hakbal of the Surging Soul",
-      "totalGames" : 3,
+      "totalGames" : 4,
       "winRate" : 0,
       "wins" : 0
     },
@@ -532,9 +532,9 @@
       "imageURLs" : [
         "https:\/\/cards.scryfall.io\/normal\/front\/e\/e\/ee228dcc-3170-4c24-80bc-28bcee07cb43.jpg?1673481644"
       ],
-      "losses" : 3,
+      "losses" : 4,
       "name" : "Henzie \"Toolbox\" Torre",
-      "totalGames" : 3,
+      "totalGames" : 4,
       "winRate" : 0,
       "wins" : 0
     },
@@ -1536,6 +1536,16 @@
       "wins" : 0
     },
     {
+      "colorIdentity" : [
+        "B",
+        "G",
+        "R",
+        "U",
+        "W"
+      ],
+      "imageURLs" : [
+        "https:\/\/cards.scryfall.io\/normal\/front\/2\/a\/2ab04c49-76a1-4896-8dca-8cb4c615f489.jpg?1783916244"
+      ],
       "losses" : 1,
       "name" : "Tom Bombadil",
       "totalGames" : 1,
@@ -1543,6 +1553,13 @@
       "wins" : 0
     },
     {
+      "colorIdentity" : [
+        "G",
+        "W"
+      ],
+      "imageURLs" : [
+        "https:\/\/cards.scryfall.io\/normal\/front\/3\/2\/329f3aca-6db7-41d3-95b2-c479d14b7fa3.jpg?1783912835"
+      ],
       "losses" : 0,
       "name" : "Trostani, Three Whispers",
       "totalGames" : 1,
@@ -1626,10 +1643,10 @@
       "imageURLs" : [
         "https:\/\/cards.scryfall.io\/normal\/front\/8\/9\/893254c7-64cc-4cb9-b79f-2c41a8935ea0.jpg?1783907900"
       ],
-      "losses" : 0,
+      "losses" : 1,
       "name" : "Vnwxt, Verbose Host",
-      "totalGames" : 1,
-      "winRate" : 1,
+      "totalGames" : 2,
+      "winRate" : 0.5,
       "wins" : 1
     },
     {
@@ -1768,8 +1785,109 @@
       "wins" : 1
     }
   ],
-  "exportedAt" : "2026-12-27T02:53:54Z",
+  "exportedAt" : "2026-12-27T05:24:50Z",
   "games" : [
+    {
+      "date" : "2026-12-27T03:12:13Z",
+      "durationSeconds" : 7924.90933406353,
+      "isInPerson" : false,
+      "notes" : "The previous game had been started, but was shut down when Margolis came back from a very quick Safeway run. Margolis cheated after Pertman played [[Windfall]] and he did not discard his hand (he just drew 6 cards). Margolis had a major comeback victory",
+      "participants" : [
+        {
+          "commanderName" : "Captain America, Team Leader",
+          "didWin" : true,
+          "openingHandSize" : 7,
+          "placement" : 0,
+          "playerName" : "Margolis",
+          "resolvedColorIdentity" : [
+            "W",
+            "U",
+            "R"
+          ],
+          "triggeredAchievements" : [
+            {
+              "description" : "Win 5 games.",
+              "id" : "wins-5",
+              "title" : "5 Wins"
+            },
+            {
+              "description" : "Consecutive wins since your last loss.",
+              "id" : "winstreak",
+              "title" : "Win Streak"
+            },
+            {
+              "description" : "Play the same commander 10+ times.",
+              "id" : "loyalpilot",
+              "title" : "Loyal Pilot"
+            },
+            {
+              "description" : "Win a game after going first.",
+              "id" : "firstblood",
+              "title" : "First Blood"
+            },
+            {
+              "description" : "Win a remote game.",
+              "id" : "digitalchampion",
+              "title" : "Digital Champion"
+            }
+          ],
+          "turnOrder" : 0,
+          "turnsPlayed" : 13
+        },
+        {
+          "commanderName" : "Henzie \"Toolbox\" Torre",
+          "didWin" : false,
+          "openingHandSize" : 7,
+          "placement" : 1,
+          "playerName" : "Jake",
+          "resolvedColorIdentity" : [
+            "B",
+            "R",
+            "G"
+          ],
+          "triggeredAchievements" : [
+
+          ],
+          "turnOrder" : 1,
+          "turnsPlayed" : 12
+        },
+        {
+          "commanderName" : "Hakbal of the Surging Soul",
+          "didWin" : false,
+          "openingHandSize" : 6,
+          "placement" : 2,
+          "playerName" : "Noah",
+          "resolvedColorIdentity" : [
+            "U",
+            "G"
+          ],
+          "triggeredAchievements" : [
+
+          ],
+          "turnOrder" : 3,
+          "turnsPlayed" : 11
+        },
+        {
+          "commanderName" : "Vnwxt, Verbose Host",
+          "didWin" : false,
+          "openingHandSize" : 7,
+          "placement" : 3,
+          "playerName" : "Pertman",
+          "resolvedColorIdentity" : [
+            "U"
+          ],
+          "triggeredAchievements" : [
+            {
+              "description" : "Consecutive losses since your last win.",
+              "id" : "lossstreak",
+              "title" : "Loss Streak"
+            }
+          ],
+          "turnOrder" : 2,
+          "turnsPlayed" : 6
+        }
+      ]
+    },
     {
       "date" : "2026-12-27T01:01:30Z",
       "durationSeconds" : 6063.238525986671,
@@ -1782,6 +1900,10 @@
           "openingHandSize" : 7,
           "placement" : 0,
           "playerName" : "Pertman",
+          "resolvedColorIdentity" : [
+            "W",
+            "G"
+          ],
           "triggeredAchievements" : [
             {
               "description" : "Win a remote game.",
@@ -1834,6 +1956,13 @@
           "openingHandSize" : 7,
           "placement" : 3,
           "playerName" : "Jake",
+          "resolvedColorIdentity" : [
+            "W",
+            "U",
+            "B",
+            "R",
+            "G"
+          ],
           "triggeredAchievements" : [
             {
               "description" : "Go first but finish last.",
@@ -11722,10 +11851,10 @@
           "title" : "Taste the Rainbow"
         }
       ],
-      "losses" : 56,
+      "losses" : 57,
       "name" : "Jake",
-      "totalGames" : 77,
-      "winRate" : 0.2727272727272727,
+      "totalGames" : 78,
+      "winRate" : 0.2692307692307692,
       "wins" : 21
     },
     {
@@ -11865,19 +11994,24 @@
     {
       "achievements" : [
         {
+          "description" : "Win 5 games.",
+          "id" : "wins-5",
+          "title" : "5 Wins"
+        },
+        {
           "description" : "Lose 10 games.",
           "id" : "losses-10",
           "title" : "10 Losses"
         },
         {
+          "description" : "Consecutive wins since your last loss.",
+          "id" : "winstreak",
+          "title" : "Win Streak"
+        },
+        {
           "description" : "Your longest winning streak ever.",
           "id" : "bestwinstreak",
           "title" : "Best Win Streak"
-        },
-        {
-          "description" : "Consecutive losses since your last win.",
-          "id" : "lossstreak",
-          "title" : "Loss Streak"
         },
         {
           "description" : "Your longest losing streak ever.",
@@ -11923,13 +12057,18 @@
           "description" : "Play 5+ distinct commanders.",
           "id" : "connoisseur",
           "title" : "Connoisseur"
+        },
+        {
+          "description" : "Play the same commander 10+ times.",
+          "id" : "loyalpilot",
+          "title" : "Loyal Pilot"
         }
       ],
       "losses" : 19,
       "name" : "Margolis",
-      "totalGames" : 23,
-      "winRate" : 0.17391304347826086,
-      "wins" : 4
+      "totalGames" : 24,
+      "winRate" : 0.20833333333333334,
+      "wins" : 5
     },
     {
       "achievements" : [
@@ -12203,10 +12342,10 @@
           "title" : "Rat Bait"
         }
       ],
-      "losses" : 71,
+      "losses" : 72,
       "name" : "Noah",
-      "totalGames" : 94,
-      "winRate" : 0.24468085106382978,
+      "totalGames" : 95,
+      "winRate" : 0.24210526315789474,
       "wins" : 23
     },
     {
@@ -12222,14 +12361,14 @@
           "title" : "25 Losses"
         },
         {
-          "description" : "Consecutive wins since your last loss.",
-          "id" : "winstreak",
-          "title" : "Win Streak"
-        },
-        {
           "description" : "Your longest winning streak ever.",
           "id" : "bestwinstreak",
           "title" : "Best Win Streak"
+        },
+        {
+          "description" : "Consecutive losses since your last win.",
+          "id" : "lossstreak",
+          "title" : "Loss Streak"
         },
         {
           "description" : "Your longest losing streak ever.",
@@ -12397,10 +12536,10 @@
           "title" : "WAIT!"
         }
       ],
-      "losses" : 47,
+      "losses" : 48,
       "name" : "Pertman",
-      "totalGames" : 89,
-      "winRate" : 0.47191011235955055,
+      "totalGames" : 90,
+      "winRate" : 0.4666666666666667,
       "wins" : 42
     }
   ]

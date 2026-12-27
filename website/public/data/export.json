@@ -380,9 +380,9 @@
       "imageURLs" : [
         "https:\/\/cards.scryfall.io\/normal\/front\/b\/c\/bc6146bf-f0c6-4557-af6a-74c643d5fc01.jpg?1783904927"
       ],
-      "losses" : 2,
+      "losses" : 3,
       "name" : "Fire Lord Azula",
-      "totalGames" : 2,
+      "totalGames" : 3,
       "winRate" : 0,
       "wins" : 0
     },
@@ -462,10 +462,10 @@
       "imageURLs" : [
         "https:\/\/cards.scryfall.io\/normal\/front\/e\/e\/ee47f23a-3ba9-4615-b170-c89d8ab99d78.jpg?1783915630"
       ],
-      "losses" : 1,
+      "losses" : 2,
       "name" : "Goreclaw, Terror of Qal Sisma",
-      "totalGames" : 2,
-      "winRate" : 0.5,
+      "totalGames" : 3,
+      "winRate" : 0.3333333333333333,
       "wins" : 1
     },
     {
@@ -1536,6 +1536,20 @@
       "wins" : 0
     },
     {
+      "losses" : 1,
+      "name" : "Tom Bombadil",
+      "totalGames" : 1,
+      "winRate" : 0,
+      "wins" : 0
+    },
+    {
+      "losses" : 0,
+      "name" : "Trostani, Three Whispers",
+      "totalGames" : 1,
+      "winRate" : 1,
+      "wins" : 1
+    },
+    {
       "colorIdentity" : [
         "B",
         "W"
@@ -1754,8 +1768,89 @@
       "wins" : 1
     }
   ],
-  "exportedAt" : "2026-12-24T06:25:24Z",
+  "exportedAt" : "2026-12-27T02:53:54Z",
   "games" : [
+    {
+      "date" : "2026-12-27T01:01:30Z",
+      "durationSeconds" : 6063.238525986671,
+      "isInPerson" : false,
+      "notes" : "Jake rolled a nat 20. Jake inadvertently cheated with [[Goldberry, River-Daughter]] by moving counters that he already had (lore counters), but it was successfully unwound which was very honorable. This note will be deleted when Jake turns 40 and it is expunged from his record. Hallie pulled a $150 shiny gyradouche during this game",
+      "participants" : [
+        {
+          "commanderName" : "Trostani, Three Whispers",
+          "didWin" : true,
+          "openingHandSize" : 7,
+          "placement" : 0,
+          "playerName" : "Pertman",
+          "triggeredAchievements" : [
+            {
+              "description" : "Win a remote game.",
+              "id" : "digitalchampion",
+              "title" : "Digital Champion"
+            }
+          ],
+          "turnOrder" : 2,
+          "turnsPlayed" : 11
+        },
+        {
+          "commanderName" : "Goreclaw, Terror of Qal Sisma",
+          "didWin" : false,
+          "openingHandSize" : 6,
+          "placement" : 1,
+          "playerName" : "Margolis",
+          "resolvedColorIdentity" : [
+            "G"
+          ],
+          "triggeredAchievements" : [
+
+          ],
+          "turnOrder" : 3,
+          "turnsPlayed" : 10
+        },
+        {
+          "commanderName" : "Fire Lord Azula",
+          "didWin" : false,
+          "openingHandSize" : 6,
+          "placement" : 2,
+          "playerName" : "Noah",
+          "resolvedColorIdentity" : [
+            "U",
+            "B",
+            "R"
+          ],
+          "triggeredAchievements" : [
+            {
+              "description" : "Play 500 total turns.",
+              "id" : "turns-500",
+              "title" : "500 Turns"
+            }
+          ],
+          "turnOrder" : 1,
+          "turnsPlayed" : 8
+        },
+        {
+          "commanderName" : "Tom Bombadil",
+          "didWin" : false,
+          "openingHandSize" : 7,
+          "placement" : 3,
+          "playerName" : "Jake",
+          "triggeredAchievements" : [
+            {
+              "description" : "Go first but finish last.",
+              "id" : "botchedit",
+              "title" : "Botched It"
+            },
+            {
+              "description" : "Roll a natural 20 at the start of the game and still lose.",
+              "id" : "nat20-loss",
+              "title" : "Rolled Well, Played Poorly"
+            }
+          ],
+          "turnOrder" : 0,
+          "turnsPlayed" : 7
+        }
+      ]
+    },
     {
       "date" : "2026-12-24T05:23:01Z",
       "durationSeconds" : 3044.270977973938,
@@ -11627,10 +11722,10 @@
           "title" : "Taste the Rainbow"
         }
       ],
-      "losses" : 55,
+      "losses" : 56,
       "name" : "Jake",
-      "totalGames" : 76,
-      "winRate" : 0.27631578947368424,
+      "totalGames" : 77,
+      "winRate" : 0.2727272727272727,
       "wins" : 21
     },
     {
@@ -11830,10 +11925,10 @@
           "title" : "Connoisseur"
         }
       ],
-      "losses" : 18,
+      "losses" : 19,
       "name" : "Margolis",
-      "totalGames" : 22,
-      "winRate" : 0.18181818181818182,
+      "totalGames" : 23,
+      "winRate" : 0.17391304347826086,
       "wins" : 4
     },
     {
@@ -12083,9 +12178,9 @@
           "title" : "75 Games"
         },
         {
-          "description" : "Play 250 total turns.",
-          "id" : "turns-250",
-          "title" : "250 Turns"
+          "description" : "Play 500 total turns.",
+          "id" : "turns-500",
+          "title" : "500 Turns"
         },
         {
           "description" : "Play 5+ distinct commanders.",
@@ -12108,10 +12203,10 @@
           "title" : "Rat Bait"
         }
       ],
-      "losses" : 70,
+      "losses" : 71,
       "name" : "Noah",
-      "totalGames" : 93,
-      "winRate" : 0.24731182795698925,
+      "totalGames" : 94,
+      "winRate" : 0.24468085106382978,
       "wins" : 23
     },
     {
@@ -12304,9 +12399,9 @@
       ],
       "losses" : 47,
       "name" : "Pertman",
-      "totalGames" : 88,
-      "winRate" : 0.4659090909090909,
-      "wins" : 41
+      "totalGames" : 89,
+      "winRate" : 0.47191011235955055,
+      "wins" : 42
     }
   ]
 }
